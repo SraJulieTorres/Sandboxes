@@ -2,16 +2,21 @@
 
 Interactive math sandboxes and games, built for Dallas ISD math classrooms.
 
+The home page is a dashboard: students choose their course (Grade 6 Advanced through Algebra II), then choose a TEKS standard to play.
+
 | Sandbox | Course and TEKS | Play |
 |---|---|---|
-| **A.2A - Box It: Domain and Range** | Algebra I · A.2A, A.6A, A.9A | [Play](https://srajulietorres.github.io/Sandboxes/box-it.html) |
-| **A.5C - Crossroads: Systems of Equations** | Algebra I · A.5C, A.2I, A.3F | [Play](https://srajulietorres.github.io/Sandboxes/a-5c-crossroads.html) |
-| **A.3C - Slope Rider: Graphing Linear Functions** | Algebra I · A.3C, A.3B | [Play](https://srajulietorres.github.io/Sandboxes/a-3c-slope-rider.html) |
-| **A.7A - Vertex Quest: Graphing Quadratic Functions** | Algebra I · A.7A, A.6A, A.8A | [Play](https://srajulietorres.github.io/Sandboxes/a-7a-vertex-quest.html) |
-| **A.9D - Boom or Bust: Exponential Growth and Decay** | Algebra I · A.9D, A.9C | [Play](https://srajulietorres.github.io/Sandboxes/a-9d-boom-or-bust.html) |
-| **8.7C - Square Up: The Pythagorean Theorem** | Grade 8 · 8.7C, 8.6C, 8.7D | [Play](https://srajulietorres.github.io/Sandboxes/8-7c-square-up.html) |
-| **6.3D - Number Line Hops: Integer Operations** | Grade 6 · 6.3D, 6.3C | [Play](https://srajulietorres.github.io/Sandboxes/6-3d-number-line-hops.html) |
-| **G.9A - Trig Ramp: Right Triangle Trigonometry** | Geometry · G.9A | [Play](https://srajulietorres.github.io/Sandboxes/g-9a-trig-ramp.html) |
+| **A.2A - Box It: Domain and Range** | A.2A | [Play](https://srajulietorres.github.io/Sandboxes/box-it.html) |
+| **A.5C - Crossroads: Systems of Equations** | A.5C | [Play](https://srajulietorres.github.io/Sandboxes/a-5c-crossroads.html) |
+| **8.7C - Square Up: The Pythagorean Theorem** | 8.7C | [Play](https://srajulietorres.github.io/Sandboxes/8-7c-square-up.html) |
+| **6.3D - Number Line Hops: Integer Operations** | 6.3D | [Play](https://srajulietorres.github.io/Sandboxes/6-3d-number-line-hops.html) |
+| **G.9A - Trig Ramp: Right Triangle Trigonometry** | G.9A | [Play](https://srajulietorres.github.io/Sandboxes/g-9a-trig-ramp.html) |
+| **A.3C - Slope Rider: Graphing Linear Functions** | A.3C | [Play](https://srajulietorres.github.io/Sandboxes/a-3c-slope-rider.html) |
+| **A.7A - Vertex Quest: Graphing Quadratic Functions** | A.7A | [Play](https://srajulietorres.github.io/Sandboxes/a-7a-vertex-quest.html) |
+| **A.9D - Boom or Bust: Exponential Growth and Decay** | A.9D | [Play](https://srajulietorres.github.io/Sandboxes/a-9d-boom-or-bust.html) |
+| **A.2C - Code Breaker: Writing Linear Equations** | A.2C | [Play](https://srajulietorres.github.io/Sandboxes/a-2c-code-breaker.html) |
+| **A.3D - Shade Zone: Graphing Linear Inequalities** | A.3D | [Play](https://srajulietorres.github.io/Sandboxes/a-3d-shade-zone.html) |
+| **A.5A - Balance Master: Solving Linear Equations** | A.5A | [Play](https://srajulietorres.github.io/Sandboxes/a-5a-balance-master.html) |
 
 ## A.2A - Box It: Domain and Range
 
