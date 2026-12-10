@@ -69,6 +69,11 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **2A.2A - Parent Parade: Key Attributes of Parent Functions** | 2A.2A | [Play](https://srajulietorres.github.io/Sandboxes/2a-2a-parent-parade.html) |
 | **2A.2B - Flip Side: Inverse Functions** | 2A.2B | [Play](https://srajulietorres.github.io/Sandboxes/2a-2b-flip-side.html) |
 | **2A.4F - Root Rescue: Quadratic and Square Root Equations** | 2A.4F | [Play](https://srajulietorres.github.io/Sandboxes/2a-4f-root-rescue.html) |
+| **2A.5A - Exp-Log Shift: Transforming Exponential and Logarithmic Functions** | 2A.5A | [Play](https://srajulietorres.github.io/Sandboxes/2a-5a-exp-log-shift.html) |
+| **2A.5D - Log Lock: Solving Exponential Equations** | 2A.5D | [Play](https://srajulietorres.github.io/Sandboxes/2a-5d-log-lock.html) |
+| **2A.6A - Cubic Shift: Transforming Cubic and Cube Root Functions** | 2A.6A | [Play](https://srajulietorres.github.io/Sandboxes/2a-6a-cubic-shift.html) |
+| **2A.6L - Seesaw: Inverse Variation** | 2A.6L | [Play](https://srajulietorres.github.io/Sandboxes/2a-6l-seesaw.html) |
+| **2A.7I - Interval Code: Domain and Range Notation** | 2A.7I | [Play](https://srajulietorres.github.io/Sandboxes/2a-7i-interval-code.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
