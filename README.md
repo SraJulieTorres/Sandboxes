@@ -2,7 +2,7 @@
 
 Interactive math sandboxes and games, built for Dallas ISD math classrooms.
 
-The home page is a dashboard: students choose their course (Grade 6 Advanced through Algebra II), then choose a TEKS standard to play.
+The home page is a dashboard: students choose their course (Grade 6 Advanced, Grade 7 Advanced, Grade 8, Algebra I, Geometry or Algebra II), then choose a TEKS standard to play.
 
 | Sandbox | Course and TEKS | Play |
 |---|---|---|
