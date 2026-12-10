@@ -32,6 +32,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.7A - Volume Vault: Cylinders, Cones and Spheres** | 8.7A | [Play](https://srajulietorres.github.io/Sandboxes/8-7a-volume-vault.html) |
 | **8.7B - Wrap It: Lateral and Total Surface Area** | 8.7B | [Play](https://srajulietorres.github.io/Sandboxes/8-7b-wrap-it.html) |
 | **8.12D - Interest Island: Simple and Compound Interest** | 8.12D | [Play](https://srajulietorres.github.io/Sandboxes/8-12d-interest-island.html) |
+| **7.3B - Sea to Summit: Rational Number Operations** | 7.3B | [Play](https://srajulietorres.github.io/Sandboxes/7-3b-sea-to-summit.html) |
+| **7.4D - Price Tag: Ratios, Rates and Percents** | 7.4D | [Play](https://srajulietorres.github.io/Sandboxes/7-4d-price-tag.html) |
+| **7.11A - Undo It: Two-Step Equations and Inequalities** | 7.11A | [Play](https://srajulietorres.github.io/Sandboxes/7-11a-undo-it.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
