@@ -262,7 +262,7 @@ ST.hist=(bins,o)=>{o=o||{};const x0=56,x1=424,y0=250,y1=28,mx=o.max||Math.max(..
   bins.forEach(([n,v],i)=>{const hl=o.hl&&o.hl.includes(i);g+=`<rect x="${x0+i*bw}" y="${Y(v)}" width="${bw}" height="${y0-Y(v)}" style="fill:var(${hl?'--ok':'--l1'});stroke:var(--bg)" stroke-width="2" opacity="${o.dim&&!hl?.35:.8}"/>`+ST.T(x0+i*bw+bw/2,y0+16,n,'--ink','middle',11)});
   if(o.title)g+=ST.T((x0+x1)/2,16,o.title,'--sub');return g};
 /* stem-and-leaf as an SVG table */
-ST.stem=(data,o)=>{o=o||{};const s=ST.sort(data),rows={};s.forEach(v=>{const st=Math.floor(v/10);(rows[st]=rows[st]||[]).push(v%10)});const keys=Object.keys(rows).map(Number),lo=Math.min(...keys),hi=Math.max(...keys);let g=ST.T(80,30,'Stem','--sub')+ST.T(200,30,'Leaf','--sub','start'),y=58;
+ST.stem=(data,o)=>{o=o||{};const s=ST.sort(data),rows={};s.forEach(v=>{const st=Math.floor(v/10);(rows[st]=rows[st]||[]).push(v%10)});const keys=Object.keys(rows).map(Number),lo=Math.min(...keys),hi=Math.max(...keys);let g=ST.T(80,30,'Stem','--sub')+ST.T(126,30,'Leaf','--sub','start'),y=58;
   for(let k=lo;k<=hi;k++){g+=ST.T(100,y,k,'--ink','end',16)+(rows[k]||[]).map((l,i)=>ST.T(130+i*22,y,l,o.hl&&o.hl(k*10+l)?'--ok':'--l1','middle',16)).join('');y+=28}
   g+=`<line x1="112" y1="40" x2="112" y2="${y-16}" style="stroke:var(--ink)" stroke-width="2"/>`+ST.T(220,y+8,o.key||`Key: ${lo}|${s.find(v=>Math.floor(v/10)===lo)%10} = ${s[0]}`,'--sub','middle',12);return g};
 
