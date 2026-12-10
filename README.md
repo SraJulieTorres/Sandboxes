@@ -20,6 +20,10 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.3B - Rate Racer: Rate of Change** | A.3B | [Play](https://srajulietorres.github.io/Sandboxes/a-3b-rate-racer.html) |
 | **A.2I - Twin Lines: Writing Systems of Equations** | A.2I | [Play](https://srajulietorres.github.io/Sandboxes/a-2i-twin-lines.html) |
 | **A.7C - Transform It: Quadratic Transformations** | A.7C | [Play](https://srajulietorres.github.io/Sandboxes/a-7c-transform-it.html) |
+| **A.8A - Root Hunter: Solving Quadratic Equations** | A.8A | [Play](https://srajulietorres.github.io/Sandboxes/a-8a-root-hunter.html) |
+| **A.9C - Growth Code: Writing Exponential Functions** | A.9C | [Play](https://srajulietorres.github.io/Sandboxes/a-9c-growth-code.html) |
+| **A.10E - Factor Factory: Factoring Trinomials** | A.10E | [Play](https://srajulietorres.github.io/Sandboxes/a-10e-factor-factory.html) |
+| **A.11B - Power Up: Laws of Exponents** | A.11B | [Play](https://srajulietorres.github.io/Sandboxes/a-11b-power-up.html) |
 
 ## A.2A - Box It: Domain and Range
 
