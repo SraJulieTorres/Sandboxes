@@ -17,6 +17,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.2C - Code Breaker: Writing Linear Equations** | A.2C | [Play](https://srajulietorres.github.io/Sandboxes/a-2c-code-breaker.html) |
 | **A.3D - Shade Zone: Graphing Linear Inequalities** | A.3D | [Play](https://srajulietorres.github.io/Sandboxes/a-3d-shade-zone.html) |
 | **A.5A - Balance Master: Solving Linear Equations** | A.5A | [Play](https://srajulietorres.github.io/Sandboxes/a-5a-balance-master.html) |
+| **A.3B - Rate Racer: Rate of Change** | A.3B | [Play](https://srajulietorres.github.io/Sandboxes/a-3b-rate-racer.html) |
+| **A.2I - Twin Lines: Writing Systems of Equations** | A.2I | [Play](https://srajulietorres.github.io/Sandboxes/a-2i-twin-lines.html) |
+| **A.7C - Transform It: Quadratic Transformations** | A.7C | [Play](https://srajulietorres.github.io/Sandboxes/a-7c-transform-it.html) |
 
 ## A.2A - Box It: Domain and Range
 
