@@ -35,6 +35,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **7.3B - Sea to Summit: Rational Number Operations** | 7.3B | [Play](https://srajulietorres.github.io/Sandboxes/7-3b-sea-to-summit.html) |
 | **7.4D - Price Tag: Ratios, Rates and Percents** | 7.4D | [Play](https://srajulietorres.github.io/Sandboxes/7-4d-price-tag.html) |
 | **7.11A - Undo It: Two-Step Equations and Inequalities** | 7.11A | [Play](https://srajulietorres.github.io/Sandboxes/7-11a-undo-it.html) |
+| **7.5C - Scale Match: Similar Shapes and Scale Drawings** | 7.5C | [Play](https://srajulietorres.github.io/Sandboxes/7-5c-scale-match.html) |
+| **7.9A - Pack It: Volume of Prisms and Pyramids** | 7.9A | [Play](https://srajulietorres.github.io/Sandboxes/7-9a-pack-it.html) |
+| **7.9B - Circle Works: Circumference and Area** | 7.9B | [Play](https://srajulietorres.github.io/Sandboxes/7-9b-circle-works.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
