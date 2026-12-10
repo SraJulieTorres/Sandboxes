@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A.2A - Box It: Domain and Range</title>
-<meta name="description" content="Box It (A.2A) is an Algebra I domain and range game. Players fit each graph inside a room by dragging walls: the left and right walls are the domain, the floor and ceiling are the range, solid walls mean included and glass walls mean not included. It has a 16-level campaign with stars and ranks, a 90-second arcade mode with streaks, and a Forge mode where players build a graph to fill a given room.">
+<meta name="description" content="A.2A - Box It is an Algebra I domain and range game. Players fit each graph inside a room by dragging walls: the left and right walls are the domain, the floor and ceiling are the range, solid walls mean included and glass walls mean not included. It has a 16-level campaign with stars and ranks, a 90-second arcade mode with streaks, and a Forge mode where players build a graph to fill a given room.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -23,6 +23,32 @@ h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.xpb{margin-top:8px;max-width:340px}.xpb .tr{height:10px;border-radius:99px;background:rgba(0,0,0,.25);overflow:hidden}.xpb .fl{height:100%;background:var(--gold);border-radius:99px;transition:width .6s}
+.xpb small{display:block;font-size:13px;opacity:.9;margin-top:3px}
+.shelf{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bdg{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:14px;padding:6px 12px 6px 8px;font-size:14px;line-height:1.2;max-width:220px}
+.bdg i{font-style:normal;font-size:24px}.bdg b{display:block;font-size:14px}.bdg span{color:var(--mut);font-size:12px}
+.bdg.off{opacity:.45;filter:grayscale(1)}.bdg.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--bg))}
+.shelfh{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}.shelfh h2{font-size:22px}.shelfh span{color:var(--mut)}
+.sec h2 .prog{font-size:15px;font-weight:500;color:var(--mut);margin-left:8px}
+.lv.boss{border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}.lv .n .bt{color:var(--gold);font-weight:700}
+.toasts{position:fixed;right:16px;bottom:16px;display:grid;gap:8px;z-index:20;pointer-events:none}
+.toast{background:var(--ink);color:var(--bg);border-radius:16px;padding:10px 16px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:tin .4s ease-out}
+.toast i{font-style:normal;font-size:28px}.toast small{display:block;opacity:.8}
+@keyframes tin{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.shake{animation:shk .4s}@keyframes shk{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.pop{position:fixed;font-weight:800;font-size:28px;color:var(--gold);pointer-events:none;z-index:15;text-shadow:0 2px 0 rgba(0,0,0,.3);animation:pup 1s ease-out forwards}
+@keyframes pup{to{transform:translateY(-60px);opacity:0}}
+.arcbar .st.hot b{color:var(--bad)}.arcbar .st.hurry{animation:pls .5s infinite alternate}@keyframes pls{to{background:color-mix(in srgb,var(--bad) 30%,var(--card))}}
+.cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
+.rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
+canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px}
+.step{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:12px;padding:6px 10px}
+.step label{font-weight:700;font-size:15px}
+.step button{min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:18px;font-weight:700}
+.step span{min-width:2.6em;text-align:center;font-weight:800;font-size:18px}
+.eqn{font-size:20px;font-weight:700}
 </style>
 </head>
 <body>
@@ -49,7 +75,8 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,34px) max(5vw,16px) 4
     <div><h1><span>Box</span>It</h1><div class="sub">Fit every graph in a room. Left and right walls are the <b>domain</b>. The floor and ceiling are the <b>range</b>.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 48</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
-  <nav class="tabs" role="tablist"><button class="tab" role="tab" data-v="map" aria-selected="true">Campaign</button><button class="tab" role="tab" data-v="arc" aria-selected="false">Arcade</button><button class="tab" role="tab" data-v="forge" aria-selected="false">Forge</button></nav>
+  <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
+  <nav class="tabs" role="tablist"><button class="tab" role="tab" data-v="map" aria-selected="true">Campaign</button><button class="tab" role="tab" data-v="arc" aria-selected="false">Arcade</button><button class="tab" role="tab" data-v="forge" aria-selected="false">Forge</button><button class="tab" role="tab" data-v="lab" aria-selected="false">Lab</button></nav>
 </div></header>
 
 <main>
@@ -80,12 +107,14 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,34px) max(5vw,16px) 4
     <div><b>Solid or glass?</b>Tap a handle. Solid = included (≤). Glass = not included (&lt;).</div>
     <div><b>Forever?</b>Drag a wall off the board to remove it (∞).</div>
   </div>
+  <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
+  <div class="shelf" id="shelf"></div>
   <div id="map"></div>
   <details class="tn"><summary>For teachers</summary><ul>
     <li>Sector 1 covers linear graphs (A.2A), sector 2 quadratics (A.6A), sector 3 exponentials f(x) = ab<sup>x</sup> (A.9A), and sector 4 reasonable domain and range in real situations, discrete and continuous (A.2A, plus A.6A for the falling phone).</li>
     <li>Wrong answers get feedback about each wall: whether the graph "pokes through" it, whether there's a gap, whether it should be solid or glass, or whether it should come down. Students read their answer as an inequality and in interval or set notation.</li>
-    <li>Stars: one for clearing, one for no wrong locks, one for not using the scanner. Arcade gives fast random practice. Forge reverses the task: students build a graph that fits a given domain and range.</li>
-    <li>Levels unlock in order. To open them all for a demo, add <b>#unlock</b> to the end of the link. Progress is saved only in each student's own browser.</li>
+    <li>Stars: one for clearing, one for no wrong locks, one for not using the scanner. Arcade gives fast random practice. Lab is free exploration with no score. Forge reverses the task: students build a graph that fits a given domain and range.</li>
+    <li>Levels unlock in order. To open them all for a demo, add <b>#unlock</b> to the end of the link. Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, a boss level at the end of each sector worth double XP, and celebrations on rank-ups. Progress is saved only in each student's own browser.</li>
   </ul><button class="lnk" id="rs">Reset my progress</button></details>
 </section>
 
@@ -186,6 +215,20 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,34px) max(5vw,16px) 4
     </div>
   </div>
 </section>
+<section class="view" id="vLab" hidden>
+  <div class="bar"><div><div class="tag">Lab · free exploration</div><h2>Graph explorer</h2></div></div>
+  <div class="duo">
+    <div class="board"><svg id="lb" viewBox="0 0 440 440" role="img" aria-label="Lab graph with its domain and range room"></svg></div>
+    <div class="side">
+      <div class="seg" role="group" aria-label="Kind of graph"><button data-fam="lin" aria-pressed="true">Line</button><button data-fam="quad" aria-pressed="false">Parabola</button><button data-fam="exp" aria-pressed="false">Exponential</button></div>
+      <div class="tip"><span class="eqn" id="leq"></span></div>
+      <div class="ctrl" id="lpar"></div>
+      <div class="ctrl" id="lend"></div>
+      <div class="spec"><h3>Domain and range</h3><div>Domain: <span class="dd" id="ld"></span></div><div>Range: <span class="rr" id="lr"></span></div></div>
+      <div class="tip">Change the graph and its ends. The room, the shadows and the domain and range update as you go. Try a parabola with a closed end on one side and an arrow on the other. What happens to the range?</div>
+    </div>
+  </div>
+</section>
 </main>
 
 <style>
@@ -199,6 +242,7 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,34px) max(5vw,16px) 4
 .ovc .sum{background:var(--card);border-radius:12px;padding:10px;text-align:left;font-size:15px;color:var(--ink)}
 .ovc .acts{justify-content:center;margin-top:16px}
 </style>
+<div class="toasts" id="toasts" aria-live="polite"></div>
 <div class="ov" id="ov" hidden><div class="ovc" id="ovc" role="dialog" aria-modal="true"></div></div>
 
 <script>
@@ -262,13 +306,33 @@ const LV=[
 const DW={x0:-10,x1:10,y0:-10,y1:10,gx:1,gy:1,lx:2,ly:2,xv:'x',yv:'y'};
 
 /* ---------- save ---------- */
-const KEY='boxit-v1';let S={stars:{},xp:0,best:0,forged:0};
+const KEY='boxit-v1';let S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s)S=Object.assign(S,s)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const unlockAll=location.hash==='#unlock';
 const tot=()=>Object.values(S.stars).reduce((a,b)=>a+b,0);
 const RANKS=[[0,'Rookie'],[6,'Wall Builder'],[15,'Room Architect'],[27,'Domain Detective'],[40,'Range Master'],[48,'Box Legend']];
-function stats(){const t=tot();$('#rank').textContent=RANKS.filter(r=>t>=r[0]).pop()[1];$('#stars').textContent=t+' / 48';$('#xp').textContent=S.xp;$('#fcount').textContent=S.forged}
+const rankOf=t=>RANKS.filter(r=>t>=r[0]).pop()[1];
+function stats(){const t=tot();$('#rank').textContent=rankOf(t);$('#stars').textContent=t+' / 48';$('#xp').textContent=S.xp;$('#fcount').textContent=S.forged;
+  const i=RANKS.findIndex(r=>r[1]===rankOf(t)),nx=RANKS[i+1],lo=RANKS[i][0];$('#xpfill').style.width=(nx?(t-lo)/(nx[0]-lo)*100:100)+'%';
+  $('#xpnext').textContent=nx?`${nx[0]-t} more star${nx[0]-t>1?'s':''} to ${nx[1]}`:'Top rank reached!';drawShelf()}
+/* ---------- badges ---------- */
+const BADGES=[['first','🎯','First Clear','Clear any level'],['flaw','💎','Flawless','3 stars on a level'],['nopeek','🙈','No Peeking','Clear 5 levels without the scanner'],['sector','🏆','Sector Champ','3 stars on every level in a sector'],
+  ['boss','👑','Boss Beater','Clear a boss level'],['camp','🗺️','Campaign Complete','Clear all 16 levels'],['streak','🔥','On Fire','Arcade streak of 5'],['arc','⚡','Arcade 1,000','Score 1,000 in one run'],
+  ['forge','🔨','Forge Master','Build 3 orders in Forge'],['lab','🔬','Explorer','Visit the Lab'],['legend','🌟','Legend','Earn all 48 stars']];
+function drawShelf(){const n=BADGES.filter(b=>S.badges[b[0]]).length;$('#bcount').textContent=`${n} of ${BADGES.length}`;
+  $('#shelf').innerHTML=BADGES.map(([k,i,t,d])=>`<div class="bdg ${S.badges[k]?'on':'off'}" title="${d}"><i aria-hidden="true">${i}</i><div><b>${t}</b><span>${d}</span></div></div>`).join('')}
+function award(k){if(S.badges[k])return;const b=BADGES.find(x=>x[0]===k);S.badges[k]=1;S.xp+=25;save();
+  const t=document.createElement('div');t.className='toast';t.innerHTML=`<i aria-hidden="true">${b[1]}</i><div><b>Badge: ${b[2]}</b><small>${b[3]} · +25 XP</small></div>`;$('#toasts').appendChild(t);
+  tone(523,.12);tone(659,.12,.1);tone(784,.12,.2);tone(1047,.3,.3);setTimeout(()=>t.remove(),4200);stats()}
+/* ---------- effects ---------- */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function confetti(n=140){if(calm)return;const c=document.createElement('canvas');c.className='cf';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);const x=c.getContext('2d');
+  const cols=['#f5b400','#e8336a','#2f6fd6','#0b8a5a','#7a3e9d','#ff8a4c'],P=Array.from({length:n},()=>({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6+4,c:pick(cols),a:Math.random()*6}));let f=0;
+  (function step(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.45;p.x+=p.vx;p.y+=p.vy;p.a+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++f<110)requestAnimationFrame(step);else c.remove()})()}
+function shake(el){if(calm||!el)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')}
+function popAt(el,txt){if(calm||!el)return;const r=el.getBoundingClientRect(),d=document.createElement('div');d.className='pop';d.textContent=txt;d.style.left=(r.left+r.width/2-30)+'px';d.style.top=(r.top-10)+'px';document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}
+
 
 /* ---------- sound ---------- */
 let snd=true,AC;
@@ -365,31 +429,32 @@ $('#lock').onclick=()=>{if(PS.done)return;const d=domOf(PS.P),r=rngOf(PS.P),G=PS
     if($('#dy').checked!==dd)msgs.push(dd?'Range: only certain outputs are possible, so turn on the discrete range.':'Range: every value in between is possible, so turn off the discrete range.')}
   const xv=PS.W.xv,yv=PS.W.yv,sum=`Domain: <b>${d.disc?xv+' ∈ '+setTxt(dots(PS.P)):ineq(xv,d)+' · '+inter(d)}</b><br>Range: <b>${r.disc?yv+' ∈ '+setTxt(r.set):ineq(yv,r)+' · '+inter(r)}</b>`;
   if(!msgs.length){PS.done=true;good();PS.mode==='arc'?arcWin():campWin(sum)}
-  else{PS.miss++;bad();pfb.className='fb show no flash';pfb.innerHTML=`<b>Not sealed yet.</b><ul>${msgs.map(m=>`<li>${m}</li>`).join('')}</ul>`;if(PS.mode==='arc')arcMiss()}
+  else{PS.miss++;bad();shake($('#vPlay .duo'));pfb.className='fb show no flash';pfb.innerHTML=`<b>Not sealed yet.</b><ul>${msgs.map(m=>`<li>${m}</li>`).join('')}</ul>`;if(PS.mode==='arc')arcMiss()}
   drawPlay()};
 
 /* ---------- campaign ---------- */
-function drawMap(){$('#map').innerHTML=SECT.map(([t,d],si)=>`<div class="sec"><h2>${t}</h2><p>${d}</p><div class="lvls">${LV.slice(si*4,si*4+4).map((L,j)=>{const i=si*4+j,st=S.stars[i]||0,open=unlockAll||i===0||(S.stars[i-1]||0)>0;
-  return`<button class="lv" data-i="${i}" ${open?'':'disabled'}><span class="n">Level ${i+1}${open?'':' · locked'}</span><span class="t">${L.n}</span><span class="s">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></span></button>`}).join('')}</div></div>`).join('')}
+function drawMap(){$('#map').innerHTML=SECT.map(([t,d],si)=>{const ss=[...Array(4).keys()].reduce((a,j)=>a+(S.stars[si*4+j]||0),0);return`<div class="sec"><h2>${t}<span class="prog">★ ${ss}/12 ${S.chests[si]?'· 🎁 bonus claimed':'· 🎁 clear all 4 for +100 XP'}</span></h2><p>${d}</p><div class="lvls">${LV.slice(si*4,si*4+4).map((L,j)=>{const i=si*4+j,st=S.stars[i]||0,open=unlockAll||i===0||(S.stars[i-1]||0)>0;
+  return`<button class="lv${j===3?' boss':''}" data-i="${i}" ${open?'':'disabled'}><span class="n">Level ${i+1}${j===3?' · <span class="bt">👑 Boss</span>':''}${open?'':' · 🔒'}</span><span class="t">${L.n}</span><span class="s">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></span></button>`}).join('')}</div></div>`}).join('')}
 $('#map').addEventListener('click',e=>{const b=e.target.closest('.lv');if(b&&!b.disabled)openLevel(+b.dataset.i)});
 function openLevel(i){const L=LV[i];show('vPlay');$('#back').textContent='← Map';$('#arcbar').classList.remove('on');$('#ptag').textContent=`Level ${i+1} · ${SECT[Math.floor(i/4)][0]}`;$('#pname').textContent=L.n;
   $('#scan').textContent='Scanner';startPlay(L.P,L.W,{mode:'camp',lvl:i,tip:L.tip,ctx:L.ctx})}
-function campWin(sum){const i=PS.lvl,st=1+(PS.miss===0)+(!PS.scanUsed),old=S.stars[i]||0,gain=Math.max(0,st-old)*50;S.stars[i]=Math.max(old,st);S.xp+=gain;save();stats();drawMap();
-  overlay(`<h2>Room sealed!</h2><div class="big">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></div><p>${PS.miss?'Locked with '+PS.miss+' miss'+(PS.miss>1?'es':''):'First try'}${PS.scanUsed?' · scanner used':''}${gain?' · +'+gain+' XP':''}</p><div class="sum">${sum}</div>
+function campWin(sum){const i=PS.lvl,boss=i%4===3,st=1+(PS.miss===0)+(!PS.scanUsed),old=S.stars[i]||0,r0=rankOf(tot());let gain=Math.max(0,st-old)*50*(boss?2:1);S.stars[i]=Math.max(old,st);const si=Math.floor(i/4);let chest='';if(!S.chests[si]&&[...Array(4).keys()].every(j=>S.stars[si*4+j])){S.chests[si]=1;gain+=100;chest=`<div class="rankup">🎁 Sector cleared! +100 XP bonus</div>`}S.xp+=gain;if(!PS.scanUsed)S.nohint++;save();const r1=rankOf(tot());stats();drawMap();award('first');if(st===3)award('flaw');if(S.nohint>=5)award('nopeek');if(boss)award('boss');if(SECT.some((_,k)=>[...Array(4).keys()].every(j=>S.stars[k*4+j]===3)))award('sector');if(LV.every((_,k)=>S.stars[k]))award('camp');if(tot()>=48)award('legend');const up=r1!==r0?`<div class="rankup">⬆️ Rank up! You are now a <b>${r1}</b>.</div>`:'';confetti(up||chest?220:st===3?140:70);
+  overlay(`<h2>${boss?'👑 Boss beaten!':'Room sealed!'}</h2><div class="big">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></div><p>${PS.miss?'Locked with '+PS.miss+' miss'+(PS.miss>1?'es':''):'First try'}${PS.scanUsed?' · scanner used':''}${gain?' · +'+gain+' XP'+(boss?' (boss ×2)':''):''}</p>${up}${chest}<div class="sum">${sum}</div>
   <div class="acts"><button class="btn" data-o="again">Replay</button><button class="btn" data-o="map">Map</button>${i<15?'<button class="btn go" data-o="next">Next level</button>':''}</div>`)}
 
 /* ---------- arcade ---------- */
 const AP=[segLine,segLine,ray,linFull,quadFull,quadPiece,quadPiece,expFull,expRay];
 let AS=null;
 function arcIntro(){overlay(`<h2>Arcade</h2><p>90 seconds. Box as many graphs as you can.<br>Each lock is worth 100 points, plus 50 for every room in your streak. A wrong lock costs 5 seconds and resets your streak.</p><p>Best score: <b>${S.best}</b></p><div class="acts"><button class="btn" data-o="map">Not now</button><button class="btn go" data-o="arcgo">Start</button></div>`)}
-function arcStart(){clearInterval(AS&&AS.iv);AS={t:90,score:0,streak:0,n:0,end:Date.now()+90000};show('vPlay');$('#back').textContent='End run';$('#arcbar').classList.add('on');$('#ptag').textContent='Arcade';arcNext();
-  AS.iv=setInterval(()=>{AS.t=Math.max(0,Math.ceil((AS.end-Date.now())/1000));$('#atime').textContent=AS.t;if(AS.t<=0)arcEnd()},200);arcHud()}
+function arcStart(){if(calm){arcGo();return}let n=3;ov.hidden=false;$('#ovc').style.background='transparent';$('#ovc').style.boxShadow='none';const tick=()=>{$('#ovc').innerHTML=`<div class="cd">${n||'Go!'}</div>`;tone(n?440:880,.15);if(n--<1)setTimeout(()=>{ov.hidden=true;$('#ovc').style.background='';$('#ovc').style.boxShadow='';arcGo()},500);else setTimeout(tick,700)};tick()}
+function arcGo(){clearInterval(AS&&AS.iv);AS={t:90,score:0,streak:0,n:0,end:Date.now()+90000};show('vPlay');$('#back').textContent='End run';$('#arcbar').classList.add('on');$('#ptag').textContent='Arcade';arcNext();
+  AS.iv=setInterval(()=>{AS.t=Math.max(0,Math.ceil((AS.end-Date.now())/1000));$('#atime').textContent=AS.t;$('#atime').parentElement.classList.toggle('hurry',+$('#atime').textContent<=10);if(AS.t<=0)arcEnd()},200);arcHud()}
 function arcNext(){AS.n++;$('#pname').textContent='Room '+AS.n;startPlay(pick(AP)(),DW,{mode:'arc',tip:'Fit the room exactly. No scanner in Arcade.'})}
-function arcHud(){$('#ascore').textContent=AS.score;$('#astreak').textContent='×'+(AS.streak+1)}
-function arcWin(){AS.score+=100+50*AS.streak;AS.streak++;arcHud();pfb.className='fb show ok';pfb.innerHTML='<b>Sealed!</b> Next room…';setTimeout(()=>{if(AS&&AS.t>0)arcNext()},650)}
+function arcHud(){$('#ascore').textContent=AS.score;$('#astreak').textContent=(AS.streak>=3?'🔥 ':'')+'×'+(AS.streak+1);$('#astreak').parentElement.classList.toggle('hot',AS.streak>=3)}
+function arcWin(){const pts=100+50*AS.streak;AS.score+=pts;AS.streak++;arcHud();popAt($('#ascore'),'+'+pts);if(AS.streak>=5)award('streak');if(AS.score>=1000)award('arc');if(AS.streak===5||AS.streak===10)confetti(50);pfb.className='fb show ok';pfb.innerHTML='<b>Sealed!</b> Next room…';setTimeout(()=>{if(AS&&AS.t>0)arcNext()},650)}
 function arcMiss(){AS.streak=0;AS.end-=5000;arcHud()}
 function arcEnd(){if(!AS)return;clearInterval(AS.iv);const sc=AS.score,nb=sc>S.best,gain=Math.floor(sc/20);if(nb)S.best=sc;S.xp+=gain;save();stats();AS=null;
-  overlay(`<h2>Time!</h2><div class="big" style="letter-spacing:0">${sc}</div><p>${nb?'New best score!':'Best: '+S.best} · +${gain} XP</p><div class="acts"><button class="btn" data-o="map">Map</button><button class="btn go" data-o="arcgo">Play again</button></div>`)}
+  if(nb&&sc)confetti(160);overlay(`<h2>${nb&&sc?'🏅 New record!':'Time!'}</h2><div class="big" style="letter-spacing:0">${sc}</div><p>${nb?'New best score!':'Best: '+S.best} · +${gain} XP</p><div class="acts"><button class="btn" data-o="map">Map</button><button class="btn go" data-o="arcgo">Play again</button></div>`)}
 
 /* ---------- forge ---------- */
 const FW=DW,fb=$('#fb'),ffb=$('#ffb');
@@ -431,19 +496,40 @@ $('#fsub').onclick=()=>{const P=fPiece();if(!P){bad();ffb.className='fb show no'
   if(!same(d,FG.spec.d))m.push(`Your domain is ${ineq('x',d)}, but the room needs ${ineq('x',FG.spec.d)}. Check where the piece starts and stops, and whether each end is open or closed.`);
   if(!same(r,FG.spec.r))m.push(`Your range is ${ineq('y',r)}, but the room needs ${ineq('y',FG.spec.r)}. Check the lowest and highest points, including a vertex.`);
   if(m.length){bad();ffb.className='fb show no flash';ffb.innerHTML=`<b>Doesn't fill the room yet.</b><ul>${m.map(x=>`<li>${x}</li>`).join('')}</ul>`;return}
-  good();if(!FG.done){FG.done=true;S.forged++;S.xp+=40;save();stats()}ffb.className='fb show ok';ffb.innerHTML='<b>Room filled! +40 XP</b> Many different graphs can fill the same room. Try another way, or press New room.'};
+  good();if(!FG.done){FG.done=true;S.forged++;S.xp+=40;save();stats();if(S.forged>=3)award('forge')}confetti(60);ffb.className='fb show ok';ffb.innerHTML='<b>Room filled! +40 XP</b> Many different graphs can fill the same room. Try another way, or press New room.'};
 
 /* ---------- navigation and overlay ---------- */
-function show(v){['vMap','vPlay','vForge'].forEach(x=>$('#'+x).hidden=x!==v);window.scrollTo({top:0})}
+function show(v){['vMap','vPlay','vForge','vLab'].forEach(x=>$('#'+x).hidden=x!==v);window.scrollTo({top:0})}
 function tabSel(v){document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v))}
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{if(AS)arcQuit();tabSel(t.dataset.v);if(t.dataset.v==='map'){drawMap();show('vMap')}else if(t.dataset.v==='forge')show('vForge');else{show('vMap');arcIntro()}});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{if(AS)arcQuit();tabSel(t.dataset.v);if(t.dataset.v==='map'){drawMap();show('vMap')}else if(t.dataset.v==='forge')show('vForge');else if(t.dataset.v==='lab'){show('vLab');labOpen();award('lab')}else{show('vMap');arcIntro()}});
 function arcQuit(){clearInterval(AS.iv);AS=null}
 $('#back').onclick=()=>{if(AS){arcEnd();return}tabSel('map');drawMap();show('vMap')};
 const ov=$('#ov');function overlay(h){$('#ovc').innerHTML=h;ov.hidden=false;const b=ov.querySelector('.btn.go')||ov.querySelector('.btn');if(b)b.focus()}
 ov.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;ov.hidden=true;const o=b.dataset.o;
   if(o==='next')openLevel(PS.lvl+1);else if(o==='again')openLevel(PS.lvl);else if(o==='arcgo'){tabSel('arc');arcStart()}else{tabSel('map');drawMap();show('vMap')}});
-$('#rs').onclick=()=>{S={stars:{},xp:0,best:0,forged:0};save();stats();drawMap()};
+$('#rs').onclick=()=>{S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{}};save();stats();drawMap()};
 
+/* ---------- lab ---------- */
+let LX={fam:'lin',m:1,c:-2,a:1,h:0,v:-3,ea:1,eb:2,L:{t:'a',x:-4},Rr:{t:'a',x:4}};
+const LPAR={lin:[['m','slope m',.5,-3,3],['c','y-intercept b',1,-8,8]],quad:[['a','a',.5,-2,2],['h','h',1,-6,6],['v','k',1,-8,8]],exp:[['ea','a',1,-4,4],['eb','b',0,0,0]]};
+const ETYPE={a:'Arrow',c:'Closed ●',o:'Open ○'},ECYC={a:'c',c:'o',o:'a'};
+function lPiece(){const F=LX.fam==='lin'?lin(LX.m,LX.c):LX.fam==='quad'?quad(LX.a,LX.h,LX.v):ex(LX.ea,LX.eb);return pc(F,LX.L.x,LX.L.t,LX.Rr.x,LX.Rr.t)}
+function lEq(){const s=n=>fmt(n);if(LX.fam==='lin'){const m=LX.m,c=LX.c;return'y = '+(m===0?'':(m===1?'':m===-1?'−':s(m))+'x')+(c===0&&m!==0?'':(m===0?s(c):(c<0?' − ':' + ')+s(Math.abs(c))))}
+  if(LX.fam==='quad'){const a=LX.a,h=LX.h,k=LX.v;return'y = '+(a===1?'':a===-1?'−':s(a))+(h===0?'x²':`(x ${h<0?'+':'−'} ${s(Math.abs(h))})²`)+(k===0?'':(k<0?' − ':' + ')+s(Math.abs(k)))}
+  return'y = '+(LX.ea===1?'':LX.ea===-1?'−':s(LX.ea)+' · ')+(LX.eb===2?'2':'(1/2)')+'ˣ'}
+function lCtl(){$('#lpar').innerHTML=LPAR[LX.fam].map(([k,n,st,lo,hi])=>k==='eb'?`<div class="step"><label>b</label><button data-tog="eb">${LX.eb===2?'2 (growth)':'1/2 (decay)'}</button></div>`:`<div class="step"><label>${n}</label><button data-p="${k}" data-d="-${st}" aria-label="Decrease ${n}">−</button><span>${fmt(LX[k])}</span><button data-p="${k}" data-d="${st}" aria-label="Increase ${n}">+</button></div>`).join('');
+  $('#lend').innerHTML=[['L','Left end'],['Rr','Right end']].map(([k,n])=>`<div class="step"><label>${n}</label><button data-e="${k}">${ETYPE[LX[k].t]}</button>${LX[k].t==='a'?'':`<button data-x="${k}" data-d="-1" aria-label="${n} left">←</button><span>x = ${fmt(LX[k].x)}</span><button data-x="${k}" data-d="1" aria-label="${n} right">→</button>`}</div>`).join('')}
+function ldraw(){const P=lPiece(),d=domOf(P),r=rngOf(P);$('#lb').innerHTML=grid(DW,'lb')+room(DW,d,r,.55)+curve(P,DW,'lb')+shadow(DW,d,r,'lb');
+  $('#leq').textContent=lEq();$('#ld').textContent=`${ineq('x',d)} · ${inter(d)}`;$('#lr').textContent=`${ineq('y',r)} · ${inter(r)}`;
+  document.querySelectorAll('#vLab [data-fam]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fam===LX.fam));lCtl()}
+function labOpen(){ldraw()}
+$('#vLab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
+  if(D.fam){LX.fam=D.fam;if(D.fam==='exp'){LX.L={t:'a',x:-4};LX.Rr={t:'a',x:4}}}
+  else if(D.p){const [,,st,lo,hi]=LPAR[LX.fam].find(p=>p[0]===D.p);let v=+(LX[D.p]+ +D.d).toFixed(2);v=cl(v,lo,hi);if((D.p==='a'||D.p==='ea')&&v===0)v=+(v+ +D.d).toFixed(2);LX[D.p]=cl(v,lo,hi)}
+  else if(D.tog)LX.eb=LX.eb===2?.5:2;
+  else if(D.e){const o=LX[D.e];o.t=ECYC[o.t]}
+  else if(D.x){const o=LX[D.x];o.x=cl(o.x+ +D.d,-10,10);if(LX.L.t!=='a'&&LX.Rr.t!=='a'&&LX.L.x>=LX.Rr.x){if(D.x==='L')LX.L.x=LX.Rr.x-1;else LX.Rr.x=LX.L.x+1}}
+  else return;click();ldraw()});
 stats();drawMap();fNew();fTool('line');
 }
 </script>
