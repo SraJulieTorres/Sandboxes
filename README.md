@@ -43,6 +43,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **7.6H - Crystal Ball: Predictions from Probability** | 7.6H | [Play](https://srajulietorres.github.io/Sandboxes/7-6h-crystal-ball.html) |
 | **7.6I - Chance Lab: Experimental and Theoretical Probability** | 7.6I | [Play](https://srajulietorres.github.io/Sandboxes/7-6i-chance-lab.html) |
 | **7.12A - Data Duel: Comparing Two Groups** | 7.12A | [Play](https://srajulietorres.github.io/Sandboxes/7-12a-data-duel.html) |
+| **6.2D - Line Up: Ordering Rational Numbers** | 6.2D | [Play](https://srajulietorres.github.io/Sandboxes/6-2d-line-up.html) |
+| **6.3E - Fraction Factory: Multiplying and Dividing Rational Numbers** | 6.3E | [Play](https://srajulietorres.github.io/Sandboxes/6-3e-fraction-factory.html) |
+| **6.4B - Ratio Ranch: Ratios and Rates** | 6.4B | [Play](https://srajulietorres.github.io/Sandboxes/6-4b-ratio-ranch.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
