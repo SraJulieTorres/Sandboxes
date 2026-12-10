@@ -509,15 +509,16 @@ ov.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)retur
   if(o==='next')openLevel(PS.lvl+1);else if(o==='again')openLevel(PS.lvl);else if(o==='arcgo'){tabSel('arc');arcStart()}else{tabSel('map');drawMap();show('vMap')}});
 $('#rs').onclick=()=>{S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{}};save();stats();drawMap()};
 
+function frac(v){v=+v;if(!isFinite(v))return String(v);if(Math.abs(v-Math.round(v))<1e-9)return fmt(Math.round(v));for(let d=2;d<=60;d++){const n=v*d;if(Math.abs(n-Math.round(n))<1e-7)return(v<0?'−':'')+Math.abs(Math.round(n))+'/'+d}return fmt(v,3)}
 /* ---------- lab ---------- */
 let LX={fam:'lin',m:1,c:-2,a:1,h:0,v:-3,ea:1,eb:2,L:{t:'a',x:-4},Rr:{t:'a',x:4}};
 const LPAR={lin:[['m','slope m',.5,-3,3],['c','y-intercept b',1,-8,8]],quad:[['a','a',.5,-2,2],['h','h',1,-6,6],['v','k',1,-8,8]],exp:[['ea','a',1,-4,4],['eb','b',0,0,0]]};
 const ETYPE={a:'Arrow',c:'Closed ●',o:'Open ○'},ECYC={a:'c',c:'o',o:'a'};
 function lPiece(){const F=LX.fam==='lin'?lin(LX.m,LX.c):LX.fam==='quad'?quad(LX.a,LX.h,LX.v):ex(LX.ea,LX.eb);return pc(F,LX.L.x,LX.L.t,LX.Rr.x,LX.Rr.t)}
-function lEq(){const s=n=>fmt(n);if(LX.fam==='lin'){const m=LX.m,c=LX.c;return'y = '+(m===0?'':(m===1?'':m===-1?'−':s(m))+'x')+(c===0&&m!==0?'':(m===0?s(c):(c<0?' − ':' + ')+s(Math.abs(c))))}
+function lEq(){const s=n=>fmt(n);if(LX.fam==='lin'){const m=LX.m,c=LX.c;return'y = '+(m===0?'':(m===1?'':m===-1?'−':Number.isInteger(m)?s(m):(m<0?'−':'')+'('+frac(Math.abs(m))+')')+'x')+(c===0&&m!==0?'':(m===0?s(c):(c<0?' − ':' + ')+s(Math.abs(c))))}
   if(LX.fam==='quad'){const a=LX.a,h=LX.h,k=LX.v;return'y = '+(a===1?'':a===-1?'−':s(a))+(h===0?'x²':`(x ${h<0?'+':'−'} ${s(Math.abs(h))})²`)+(k===0?'':(k<0?' − ':' + ')+s(Math.abs(k)))}
   return'y = '+(LX.ea===1?'':LX.ea===-1?'−':s(LX.ea)+' · ')+(LX.eb===2?'2':'(1/2)')+'ˣ'}
-function lCtl(){$('#lpar').innerHTML=LPAR[LX.fam].map(([k,n,st,lo,hi])=>k==='eb'?`<div class="step"><label>b</label><button data-tog="eb">${LX.eb===2?'2 (growth)':'1/2 (decay)'}</button></div>`:`<div class="step"><label>${n}</label><button data-p="${k}" data-d="-${st}" aria-label="Decrease ${n}">−</button><span>${fmt(LX[k])}</span><button data-p="${k}" data-d="${st}" aria-label="Increase ${n}">+</button></div>`).join('');
+function lCtl(){$('#lpar').innerHTML=LPAR[LX.fam].map(([k,n,st,lo,hi])=>k==='eb'?`<div class="step"><label>b</label><button data-tog="eb">${LX.eb===2?'2 (growth)':'1/2 (decay)'}</button></div>`:`<div class="step"><label>${n}</label><button data-p="${k}" data-d="-${st}" aria-label="Decrease ${n}">−</button><span>${k==='m'?frac(LX[k]):fmt(LX[k])}</span><button data-p="${k}" data-d="${st}" aria-label="Increase ${n}">+</button></div>`).join('');
   $('#lend').innerHTML=[['L','Left end'],['Rr','Right end']].map(([k,n])=>`<div class="step"><label>${n}</label><button data-e="${k}">${ETYPE[LX[k].t]}</button>${LX[k].t==='a'?'':`<button data-x="${k}" data-d="-1" aria-label="${n} left">←</button><span>x = ${fmt(LX[k].x)}</span><button data-x="${k}" data-d="1" aria-label="${n} right">→</button>`}</div>`).join('')}
 function ldraw(){const P=lPiece(),d=domOf(P),r=rngOf(P);$('#lb').innerHTML=grid(DW,'lb')+room(DW,d,r,.55)+curve(P,DW,'lb')+shadow(DW,d,r,'lb');
   $('#leq').textContent=lEq();$('#ld').textContent=`${ineq('x',d)} · ${inter(d)}`;$('#lr').textContent=`${ineq('y',r)} · ${inter(r)}`;
