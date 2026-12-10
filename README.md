@@ -29,6 +29,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.5D - Trend Setter: Trend Lines and Predictions** | 8.5D | [Play](https://srajulietorres.github.io/Sandboxes/8-5d-trend-setter.html) |
 | **8.10C - Shape Shifter: Transformations on the Plane** | 8.10C | [Play](https://srajulietorres.github.io/Sandboxes/8-10c-shape-shifter.html) |
 | **8.3C - Zoom Lab: Dilations on the Plane** | 8.3C | [Play](https://srajulietorres.github.io/Sandboxes/8-3c-zoom-lab.html) |
+| **8.7A - Volume Vault: Cylinders, Cones and Spheres** | 8.7A | [Play](https://srajulietorres.github.io/Sandboxes/8-7a-volume-vault.html) |
+| **8.7B - Wrap It: Lateral and Total Surface Area** | 8.7B | [Play](https://srajulietorres.github.io/Sandboxes/8-7b-wrap-it.html) |
+| **8.12D - Interest Island: Simple and Compound Interest** | 8.12D | [Play](https://srajulietorres.github.io/Sandboxes/8-12d-interest-island.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
