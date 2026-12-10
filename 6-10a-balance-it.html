@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.10A - Balance It: One-Step Equations and Inequalities</title>
+<meta name="claude:search" content="6.10A - Balance It is a Grade 6 game about modeling and solving one-variable, one-step equations and inequalities that represent problems, including geometric concepts. It has a 12-level campaign with stars and boss levels, a 90-second arcade, a Forge where students build an equation with a given solution, and a Lab balance scale that tips for any value of x.">
+<meta name="description" content="6.10A - Balance It is a Grade 6 game about modeling and solving one-variable, one-step equations and inequalities that represent problems, including geometric concepts. It has a 12-level campaign with stars and boss levels, a 90-second arcade, a Forge where students build an equation with a given solution, and a Lab balance scale that tips for any value of x.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#12131a;--mut:#575c70;--line:#dcdfe9;--grid:#eceef4;--axis:#878ca0;--brand:#0c8599;--l1:#e8336a;--l2:#6a3fd6;--pin:#f5a300;--card:#f2f7fa;--ok:#0b8a5a;--bad:#cf2f26;--gold:#f5b400}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1116;--ink:#eef0f7;--mut:#a5aabf;--line:#2b303f;--grid:#1a1e29;--axis:#5f6579;--brand:#66d9e8;--l1:#ff6f93;--l2:#a98bff;--pin:#ffc24a;--card:#151b24;--ok:#3fd69b;--bad:#ff8077}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.top{background:var(--brand);color:#fff;padding:clamp(20px,3vw,32px) max(5vw,16px) 0}
+.in{max-width:1240px;margin:0 auto}
+.hd{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between}
+.top h1{font-size:clamp(34px,6vw,52px);font-weight:800;letter-spacing:-.02em}
+.top h1 .x{display:inline-block;transform:rotate(45deg);font-size:.8em;margin:0 4px}
+.teks{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700;margin-bottom:6px}
+.sub{opacity:.92;margin-top:8px;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.st{background:rgba(0,0,0,.2);border-radius:12px;padding:8px 14px;line-height:1.2}
+.st small{display:block;opacity:.8;font-size:13px}.st b{font-size:20px;white-space:nowrap}
+.snd{background:rgba(255,255,255,.16);border:0;color:#fff;border-radius:12px;padding:0 14px;min-height:48px}
+.tabs{display:flex;gap:6px;margin-top:20px;overflow-x:auto}
+.tab{flex:none;border:0;background:rgba(255,255,255,.16);color:#fff;padding:12px 20px;border-radius:12px 12px 0 0;min-height:48px;font-weight:500}
+.tab[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:700}
+main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 48px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:24px}
+.how div{background:var(--card);border-radius:14px;padding:12px 14px;font-size:15px}
+.how b{display:block;font-size:16px}
+@media(max-width:760px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sec{margin-bottom:22px}.sec h2{font-size:22px}.sec p{margin:2px 0 10px;color:var(--mut)}
+.lvls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:620px){.lvls{grid-template-columns:minmax(0,1fr)}}
+.lv{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:12px 14px;min-height:92px;display:grid;align-content:space-between}
+.lv:hover:not(:disabled){border-color:var(--brand)}
+.lv .n{font-size:13px;color:var(--mut)}.lv .t{font-weight:700;font-size:17px}
+.lv .s{color:var(--gold);font-size:18px;letter-spacing:2px}.lv .s i{color:var(--line);font-style:normal}
+.lv:disabled{opacity:.5;cursor:default;background:var(--card)}
+.tn{border-top:1px solid var(--line);margin-top:28px;padding-top:12px;color:var(--mut);font-size:15px;max-width:84ch}
+.tn summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
+.lnk{background:none;border:0;color:var(--brand);text-decoration:underline;padding:8px 0;min-height:44px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:16px}
+.bk{border:1.5px solid var(--line);background:var(--bg);border-radius:12px;min-height:44px;padding:0 14px}
+.bar h2{font-size:clamp(22px,3vw,30px)}.bar .tag{color:var(--mut);font-size:15px}
+.arcbar{display:none;gap:8px;margin-left:auto}.arcbar.on{display:flex}.arcbar .st{background:var(--card);color:var(--ink)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start}
+@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
+.board{border:1.5px solid var(--line);border-radius:18px;padding:6px;background:var(--bg);max-width:540px;width:100%}
+.board svg{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+.board svg [data-h]{cursor:grab}
+.cover{display:grid;place-items:center;aspect-ratio:1;background:var(--card);border-radius:14px;color:var(--mut);text-align:center;padding:20px}
+.side{display:grid;gap:12px}
+.tip{background:var(--card);border-radius:14px;padding:12px 16px}
+.tip.ctx{border-left:5px solid var(--brand);font-size:17px}
+.sys{border:2px solid var(--line);border-radius:16px;padding:12px 16px;font-size:20px;font-weight:700;display:grid;gap:4px}
+.sys .e1{color:var(--l1)}.sys .e2{color:var(--l2)}
+.sys small{font-size:14px;color:var(--mut);font-weight:400}
+.cards{display:grid;gap:8px}
+.cards button{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;min-height:48px;font-size:17px}
+.cards button[aria-pressed=true]{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 10%,var(--bg))}
+.kind{display:flex;flex-wrap:wrap;gap:8px}
+.kind button{flex:1 1 150px;border:2px solid var(--line);background:var(--bg);border-radius:12px;min-height:48px;padding:0 12px}
+.kind button[aria-pressed=true]{border-color:var(--brand);background:var(--brand);color:#fff;font-weight:700}
+.ans{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:20px;font-weight:700}
+.ans input{width:5.2em;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);text-align:center;font-size:20px;font-weight:700}
+.ans label{font-size:15px;font-weight:500;color:var(--mut)}
+.pad{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border-radius:14px;padding:10px 12px}
+.pad label{font-weight:700}
+.pad select{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:0 8px}
+.pad button{min-height:44px;min-width:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:18px;font-weight:700}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 18px;font-weight:500}
+.btn.go{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:0 26px}
+.btn:disabled{opacity:.45;cursor:default}
+.fb{border-radius:14px;padding:12px 16px;display:none}
+.fb.show{display:block}
+.fb.ok{background:color-mix(in srgb,var(--ok) 14%,var(--bg));border-left:5px solid var(--ok)}
+.fb.no{background:color-mix(in srgb,var(--bad) 12%,var(--bg));border-left:5px solid var(--bad)}
+.fb.hint{background:var(--card);border-left:5px solid var(--pin)}
+.fb ul{margin:6px 0 0;padding-left:20px}
+.chk{font-size:15px;color:var(--mut)}.chk b{color:var(--ink)}
+.spec{background:var(--card);border-radius:14px;padding:14px 16px;font-size:18px}
+.spec b{color:var(--brand)}
+.ov{position:fixed;inset:0;background:rgba(10,10,25,.55);display:grid;place-items:center;padding:16px;z-index:9}
+.ovc{background:var(--bg);border-radius:22px;padding:26px;max-width:460px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.ovc h2{font-size:32px;margin-bottom:6px}
+.big{font-size:46px;letter-spacing:6px;color:var(--gold)}.big i{color:var(--line);font-style:normal}
+.ovc p{color:var(--mut);margin:8px 0}
+.ovc .sum{background:var(--card);border-radius:12px;padding:10px;text-align:left;font-size:15px;color:var(--ink)}
+.ovc .acts{justify-content:center;margin-top:16px}
+:root{--sub:var(--mut);--warn:#f59f00}
+
+.fr{display:inline-flex;flex-direction:column;align-items:center;gap:4px}.fr input{width:4.2em;min-height:42px}.fr .ln{width:100%;height:3px;border-radius:2px;background:var(--ink)}
+.ff{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.ff>input,.ff .fr input{width:3.6em;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--bg);text-align:center;font-size:19px;font-weight:700}.ff .ffb{min-height:36px;min-width:40px;border-radius:9px;border:1.5px solid var(--line);background:var(--bg);font-size:13px;font-weight:700;padding:0 6px}
+.unit{font-size:18px;color:var(--mut);font-weight:500}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.step{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:12px;padding:6px 10px}
+.step label{font-weight:700;font-size:15px}
+.step button{min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:20px;font-weight:700}
+.step span{min-width:2.4em;text-align:center;font-weight:800;font-size:18px}
+.step select{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:18px;padding:0 8px}
+.step input[type=range]{width:160px}
+.read{background:var(--card);border-radius:14px;padding:10px 14px;margin-top:10px;font-size:16px}
+.q{font-size:19px}
+.cards button{font-size:19px}
+.xpb{margin-top:8px;max-width:340px}.xpb .tr{height:10px;border-radius:99px;background:rgba(0,0,0,.25);overflow:hidden}.xpb .fl{height:100%;background:var(--gold);border-radius:99px;transition:width .6s}
+.xpb small{display:block;font-size:13px;opacity:.9;margin-top:3px}
+.shelf{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bdg{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:14px;padding:6px 12px 6px 8px;font-size:14px;line-height:1.2;max-width:220px}
+.bdg i{font-style:normal;font-size:24px}.bdg b{display:block;font-size:14px}.bdg span{color:var(--mut);font-size:12px}
+.bdg.off{opacity:.45;filter:grayscale(1)}.bdg.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--bg))}
+.shelfh{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}.shelfh h2{font-size:22px}.shelfh span{color:var(--mut)}
+.sec h2 .prog{font-size:15px;font-weight:500;color:var(--mut);margin-left:8px}
+.lv.boss{border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}.lv .n .bt{color:var(--gold);font-weight:700}
+.toasts{position:fixed;right:16px;bottom:16px;display:grid;gap:8px;z-index:20;pointer-events:none}
+.toast{background:var(--ink);color:var(--bg);border-radius:16px;padding:10px 16px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:tin .4s ease-out}
+.toast i{font-style:normal;font-size:28px}.toast small{display:block;opacity:.8}
+@keyframes tin{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.shake{animation:shk .4s}@keyframes shk{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.pop{position:fixed;font-weight:800;font-size:28px;color:var(--gold);pointer-events:none;z-index:15;text-shadow:0 2px 0 rgba(0,0,0,.3);animation:pup 1s ease-out forwards}
+@keyframes pup{to{transform:translateY(-60px);opacity:0}}
+.arcbar .st.hot b{color:var(--bad)}.arcbar .st.hurry{animation:pls .5s infinite alternate}@keyframes pls{to{background:color-mix(in srgb,var(--bad) 30%,var(--card))}}
+.cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
+.rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
+canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
+.board svg{display:block;width:100%;height:auto}#vLab .btn[aria-pressed=true],#vForge .btn[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}.ctrl .btn[data-o]{min-width:46px;font-size:20px}</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
+  <div class="hd">
+    <div><span class="teks">6.10A · 6.9A · 6.10B</span><h1>Balance It</h1><div class="sub">Keep the scale level. Solve one-step equations with inverse operations, then graph one-step inequalities on a number line.</div></div>
+    <div class="stats"><div class="st"><small>Rank</small><b id="rank">Balance It Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
+  </div>
+  <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
+  <nav class="tabs" role="tablist"><button class="tab" role="tab" data-v="map" aria-selected="true">Campaign</button><button class="tab" role="tab" data-v="arc" aria-selected="false">Arcade</button><button class="tab" role="tab" data-v="forge" aria-selected="false">Forge</button><button class="tab" role="tab" data-v="lab" aria-selected="false">Lab</button></nav>
+</div></header>
+
+<main>
+<section id="vMap">
+  <div class="how"><div><b>Inverse</b>+ undoes −, × undoes ÷.</div><div><b>Both sides</b>Do the same thing to both sides.</div><div><b>Inequality</b>Open circle for < >, closed for ≤ ≥.</div><div><b>Stars</b>Clear the level, no wrong answers, no hints.</div></div>
+  <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
+  <div class="shelf" id="shelf"></div>
+  <div id="map"></div>
+  <details class="tn"><summary>For teachers</summary><ul><li>Readiness standard 6.10A: model and solve one-variable, one-step equations and inequalities that represent problems, including geometric concepts. Also supports 6.9A (writing them) and 6.10B (checking solutions).</li><li>Sector 1 solves addition and subtraction equations with decimals and with x on the right. Sector 2 solves multiplication and division equations, including a fraction coefficient. Sector 3 solves and graphs inequalities. Sector 4 writes and solves equations and an inequality from stories.</li><li>A balance scale shows each equation, and the steps and solution appear when the answer is right. Inequalities are graphed with open or closed circles. Feedback catches doing the same operation instead of the inverse and confusing open and closed circles.</li><li>Arcade gives fast one-step equations. Forge has students build an equation with a given solution and right side. Lab tips the scale for any value of x and shows the solution.</li>
+    <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
+    <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
+  </ul><button class="lnk" id="rs">Reset my progress</button></details>
+</section>
+
+<section id="vPlay" hidden>
+  <div class="bar"><button class="bk" id="back">← Map</button><div><div class="tag" id="ptag"></div><h2 id="pname"></h2></div>
+    <div class="arcbar" id="arcbar"><div class="st"><small>Time</small><b id="atime">90</b></div><div class="st"><small>Score</small><b id="ascore">0</b></div><div class="st"><small>Streak</small><b id="astreak">×1</b></div></div></div>
+  <div class="duo">
+    <div><div class="board" style="padding:10px"><svg id="pb" viewBox="0 0 440 280" role="img" aria-label="Balance scale"></svg></div>
+<div class="read" id="prd" aria-live="polite"></div></div>
+    <div class="side">
+      <div class="tip ctx" id="ptip"></div>
+      <div class="cards" id="pcards" hidden role="group" aria-label="Choose an answer"></div>
+      <div class="ans" id="pans"><input id="av" inputmode="decimal" autocomplete="off" aria-label="Your answer"><span class="fr" id="afr" hidden><input id="avn" inputmode="numeric" autocomplete="off" aria-label="Numerator (top)"><span class="ln"></span><input id="avd" inputmode="numeric" autocomplete="off" aria-label="Denominator (bottom)"></span><span class="unit" id="aunit"></span><button class="btn" id="afb" type="button" hidden>Type a fraction</button></div>
+      <div class="acts"><button class="btn go" id="lock">Check</button><button class="btn" id="hint">Hint</button></div>
+      <div class="fb" id="pfb" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="vForge" hidden>
+  <div class="bar"><div><div class="tag">Forge · built: <b id="fcount">0</b></div><h2>Build the equation</h2></div></div>
+  <div class="duo">
+  <div><div class="board" style="padding:10px"><svg id="fb" viewBox="0 0 440 280" role="img" aria-label="Forge balance"></svg></div>
+  <div class="ctrl" id="fctl"></div></div>
+  <div class="side">
+    <div class="spec" id="fspec"></div>
+    <div class="sys" id="fsys"></div>
+    <div class="acts"><button class="btn go" id="fsub">Check</button><button class="btn" id="fnew">New target</button></div>
+    <div class="fb" id="ffb" aria-live="polite"></div>
+  </div>
+</div>
+</section>
+
+<section id="vLab" hidden>
+  <div class="bar"><div><div class="tag">Lab · free exploration</div><h2>Balance lab</h2></div></div>
+  <div class="duo">
+  <div><div class="board" style="padding:10px"><svg id="lb" viewBox="0 0 440 280" role="img" aria-label="Lab balance"></svg></div>
+  <div class="ctrl" id="lctl"></div></div>
+  <div class="side">
+    <div class="sys" id="lsum"></div>
+    <div class="tip">An equation is a balanced scale. Do the <b>inverse</b> operation to both sides to keep it balanced: subtraction undoes addition, division undoes multiplication. Try different values of x and watch the scale tip.</div>
+  </div>
+</div>
+</section>
+</main>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="ov" id="ov" hidden><div class="ovc" id="ovc" role="dialog" aria-modal="true"></div></div>
+<script>
+{
+const KEY='balanceit-v1',RANKS=[[0,'Balance It Rookie'],[6,'Balance It Apprentice'],[14,'Balance It Pro'],[24,'Balance It Expert'],[32,'Balance It Master'],[36,'Balance It Legend']],WIN='Balanced!',ARC_RULES='Solve one-step equations.',ARC_NAME='Scale';
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[R(0,a.length-1)];
+const near=(a,b,t=1e-6)=>Math.abs(a-b)<=t,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const fmt=(n,d=3)=>{n=+(+n).toFixed(d);return (n<0?'−':'')+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:d})};
+const num=v=>{v=(v||'').trim().replace(/[−–]/g,'-').replace(/,/g,'').replace(/\s*(°|degrees?|feet|ft|inches|in\.?|meters|m|units?)$/i,'');if(/^-?(\d+\.?\d*|\.\d+)$/.test(v))return+v;const m=v.match(/^(-?\d+)\s*\/\s*(-?\d+)$/);return m&&+m[2]!==0?+m[1]/+m[2]:NaN};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1};
+function frac(v){v=+v;if(!isFinite(v))return String(v);if(Math.abs(v-Math.round(v))<1e-9)return fmt(Math.round(v));for(let d=2;d<=60;d++){const n=v*d;if(Math.abs(n-Math.round(n))<1e-7)return(v<0?'−':'')+Math.abs(Math.round(n))+'/'+d}return fmt(v,3)}
+function fracField(id,label){return`<span class="ff" id="${id}"><input class="ffw" inputmode="decimal" autocomplete="off" aria-label="${label}"><span class="fr" hidden><input class="ffn" inputmode="numeric" autocomplete="off" aria-label="${label} numerator"><span class="ln"></span><input class="ffd" inputmode="numeric" autocomplete="off" aria-label="${label} denominator"></span><button type="button" class="ffb" title="Switch between a fraction and a decimal" aria-label="Enter as a fraction">a/b</button></span>`}
+function ffVal(id){const r=document.getElementById(id);if(!r.querySelector('.fr').hidden){const n=num(r.querySelector('.ffn').value),d=num(r.querySelector('.ffd').value);return d===0?NaN:n/d}return num(r.querySelector('.ffw').value)}
+function ffClear(id){const r=document.getElementById(id);r.querySelectorAll('input').forEach(i=>i.value='');r.querySelector('.fr').hidden=true;r.querySelector('.ffw').hidden=false;r.querySelector('.ffb').textContent='a/b'}
+document.addEventListener('click',e=>{const b=e.target.closest('.ffb');if(!b)return;const r=b.parentNode,fr=r.querySelector('.fr'),on=fr.hidden;fr.hidden=!on;r.querySelector('.ffw').hidden=on;b.textContent=on?'0.5':'a/b';b.setAttribute('aria-label',on?'Enter as a decimal':'Enter as a fraction');if(on)r.querySelector('.ffn').focus()});
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+
+
+const SECT=[['Sector 1 · Add and subtract','Subtraction undoes addition.'],['Sector 2 · Multiply and divide','Division undoes multiplication.'],['Sector 3 · Inequalities','Solve like an equation. Graph a ray.'],['Sector 4 · Real problems','Write it, then solve it.']];
+const Tt=(x,y,t,c,a,sz)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||16}" font-weight="800" style="fill:var(${c||'--ink'});paint-order:stroke;stroke:var(--bg);stroke-width:3px">${t}</text>`;
+function scale(L,Rt,tilt,o){o=o||{};const a=cl(tilt,-1,1)*12*Math.PI/180,cx=220,cy=90,len=150,lx=cx-len*Math.cos(a),ly=cy-len*Math.sin(a)*-1,rx=cx+len*Math.cos(a),ry=cy+len*Math.sin(a)*-1;
+  let g=`<path d="M${cx-30} 250 h60 l-20 -20 h-20z" style="fill:var(--ink)"/><line x1="${cx}" y1="230" x2="${cx}" y2="${cy}" style="stroke:var(--ink)" stroke-width="5"/><line x1="${lx}" y1="${ly}" x2="${rx}" y2="${ry}" style="stroke:var(--ink)" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="7" style="fill:var(--brand)"/>`;
+  [[lx,ly,L,'--l1'],[rx,ry,Rt,'--l2']].forEach(([x,y,t,c])=>{g+=`<line x1="${x}" y1="${y}" x2="${x-40}" y2="${y+50}" style="stroke:var(--line)" stroke-width="2"/><line x1="${x}" y1="${y}" x2="${x+40}" y2="${y+50}" style="stroke:var(--line)" stroke-width="2"/><path d="M${x-60} ${y+50} h120 q-10 22 -60 22 q-50 0 -60 -22z" style="fill:color-mix(in srgb,var(${c}) 22%,var(--bg));stroke:var(${c})" stroke-width="2.5"/>`+Tt(x,y+42,t,c,'middle',20)});
+  return g+(o.lab?Tt(220,275,o.lab,'--ok','middle',18):'')}
+function nl(v,s,o){o=o||{};const lo=o.lo??-10,hi=o.hi??10,x0=30,W=380,y=o.y??200,X=q=>x0+(q-lo)/(hi-lo)*W,st=(hi-lo)>20?5:(hi-lo)>12?2:1;let g=`<line x1="${x0-6}" y1="${y}" x2="${x0+W+6}" y2="${y}" style="stroke:var(--ink)" stroke-width="2"/>`;
+  for(let q=lo;q<=hi;q+=st)g+=`<line x1="${X(q)}" y1="${y-6}" x2="${X(q)}" y2="${y+6}" style="stroke:var(--ink)"/>`+Tt(X(q),y+22,fmt(q),'--sub','middle',11);
+  if(v!=null){const right=s[0]==='>';g+=`<line x1="${X(v)}" y1="${y}" x2="${right?x0+W+6:x0-6}" y2="${y}" style="stroke:var(--ok)" stroke-width="7" stroke-linecap="round" opacity=".8"/><circle cx="${X(v)}" cy="${y}" r="8" style="fill:${s.length>1?'var(--ok)':'var(--bg)'};stroke:var(--ok)" stroke-width="3"/>`}return g}
+let CUR=null;function show(f,read){CUR=f;$('#pb').innerHTML=f(false);$('#prd').innerHTML=read||'&nbsp;'}
+const reveal=()=>{if(CUR)$('#pb').innerHTML=CUR(true)};
+const E=(n,q,ans,L,Rt,steps,hints,why,fix,o)=>{o=o||{};return{n,q,ans,tol:1e-6,frac:!!o.frac,unit:o.unit||'',setup:()=>show(d=>scale(d?'x':L,d?fmt(ans):Rt,0,{lab:d?steps:''}),o.read),onSolve:reveal,hints,why,fix}};
+const SY={'>':'>','<':'<','>=':'≥','<=':'≤'};
+const I=(n,q,ineq,v,s,o,hints,why)=>{const opts=[`x ${SY[s]} ${v}`,`x ${SY[{'>':'<','<':'>','>=':'<=','<=':'>='}[s]]} ${v}`,`x ${SY[s.length>1?s[0]:s+'=']} ${v}`,`x = ${v}`];return{n,q,inp:'choice',opts,ok:0,keep:true,setup:()=>show(d=>Tt(220,90,ineq,'--ink','middle',30)+(d?Tt(220,140,`x ${SY[s]} ${v}`,'--ok','middle',26):'')+nl(d?v:null,s,o)),onSolve:reveal,hints,why,fix:k=>k===1?'Adding, subtracting and dividing by a positive number keeps the sign the same direction.':k===2?'Check whether the boundary number itself is included.':'An inequality has many solutions, not just one.'}};
+const LV=[
+ E('Take away','Solve <b>x + 7 = 15</b>.',8,'x + 7','15','x + 7 − 7 = 15 − 7 → x = 8',['Subtract 7 from both sides.','15 − 7.'],'x + 7 − 7 = 15 − 7, so x = 8.',v=>v===22?'Undo + 7 by subtracting 7, not adding.':'Subtract 7 from both sides.'),
+ E('Decimal subtract','Solve <b>x − 2.5 = 4</b>.',6.5,'x − 2.5','4','x − 2.5 + 2.5 = 4 + 2.5 → x = 6.5',['Add 2.5 to both sides.','4 + 2.5.'],'x = 4 + 2.5 = 6.5.',v=>v===1.5?'Undo − 2.5 by adding 2.5.':'Add 2.5 to both sides.'),
+ E('Flip sides','Solve <b>12 = x + 4.75</b>.',7.25,'12','x + 4.75','12 − 4.75 = x → x = 7.25',['The x can be on the right.','12 − 4.75.'],'12 − 4.75 = 7.25, so x = 7.25.',v=>v===16.75?'Subtract 4.75 from 12.':'12 − 4.75.'),
+ E('Groups of x','Solve <b>4x = 28</b>.',7,'4x','28','4x ÷ 4 = 28 ÷ 4 → x = 7',['4x means 4 times x.','Divide both sides by 4.'],'28 ÷ 4 = 7, so x = 7.',v=>v===24||v===112?'4x is multiplication: undo it by dividing by 4.':'28 ÷ 4.'),
+ E('Divided by 3','Solve <b>x/3 = 6</b>.',18,'x ÷ 3','6','(x ÷ 3) × 3 = 6 × 3 → x = 18',['Multiply both sides by 3.','6 × 3.'],'x = 6 × 3 = 18.',v=>v===2?'Undo dividing by multiplying by 3.':'Multiply both sides by 3.'),
+ E('Fraction times x','Solve <b>(2/3)x = 10</b>.',15,'(2/3)x','10','x = 10 ÷ (2/3) = 10 × 3/2 = 15',['Divide by 2/3: multiply by 3/2.','10 × 3/2.'],'x = 10 × 3/2 = 15.',v=>Math.abs(v-20/3)<1e-6?'Divide by 2/3, which is the same as multiplying by 3/2.':'Multiply both sides by 3/2.'),
+ I('Greater than','Solve <b>x + 3 > 8</b>.','x + 3 > 8',5,'>',{lo:-2,hi:12},['Subtract 3 from both sides.','8 − 3 = 5.'],'x > 5: every number greater than 5. The open circle means 5 is not included.'),
+ I('At most','Solve <b>4x ≤ 20</b>.','4x ≤ 20',5,'<=',{lo:-2,hi:12},['Divide both sides by 4.','20 ÷ 4 = 5.'],'x ≤ 5. The closed circle means 5 is included.'),
+ I('Negative side','Solve <b>x − 6 ≥ −2</b>.','x − 6 ≥ −2',4,'>=',{lo:-4,hi:10},['Add 6 to both sides.','−2 + 6 = 4.'],'x ≥ 4.'),
+ E('Ticket count','Tickets cost <b>$8</b> each. Jo spent <b>$56</b>. Write and solve 8t = 56. How many tickets?',7,'8t','56','8t ÷ 8 = 56 ÷ 8 → t = 7',['8t = 56.','56 ÷ 8.'],'8t = 56, so t = 7 tickets.',v=>v===48||v===448?'Divide 56 by 8.':'56 ÷ 8.',{unit:'tickets'}),
+ {n:'Elevator',inp:'choice',q:'An elevator holds at most <b>12</b> people. <b>7</b> are inside. Which inequality shows how many more people, p, can get on?',opts:['p + 7 ≤ 12','p + 7 ≥ 12','p + 7 < 7','7p ≤ 12'],ok:0,setup:()=>show(d=>Tt(220,80,'at most 12 people','--ink','middle',24)+(d?Tt(220,130,'p + 7 ≤ 12  →  p ≤ 5','--ok','middle',24):'')+nl(d?5:null,'<=',{lo:0,hi:12})),onSolve:reveal,fix:v=>v===1?'"At most" means less than or equal to.':v===3?'7 people are added to p, not multiplied.':'Total people = p + 7.',hints:['Total people = p + 7.','"At most 12" means ≤ 12.'],why:'p + 7 ≤ 12, so p ≤ 5. Up to 5 more people.'},
+ E('Shirt price','Jenna had <b>$35</b>. After buying a shirt she has <b>$12.50</b> left. Solve 35 − s = 12.50. What did the shirt cost?',22.5,'35 − s','12.50','35 − 12.50 = s → s = 22.50',['The shirt price plus what is left is $35.','35 − 12.50.'],'s = 35 − 12.50 = $22.50.',v=>v===47.5?'Subtract: 35 − 12.50.':'35 − 12.50.',{unit:'dollars'})];
+
+function arcItem(){const t=pick(['+','−','×','÷']),x=R(2,15),c=R(2,9);let L,Rt;if(t==='+'){L=`x + ${c}`;Rt=x+c}else if(t==='−'){L=`x − ${c}`;Rt=x-c}else if(t==='×'){L=`${c}x`;Rt=c*x}else{L=`x ÷ ${c}`;Rt=x;}const ans=t==='÷'?x*c:x;
+  return{q:`Solve ${L} = ${fmt(Rt)}`,ans,tol:1e-6,setup:()=>show(d=>scale(L,fmt(Rt),0)),fix:()=>'Use the inverse operation.',quick:`x = ${ans}`}}
+
+/* ---------- forge ---------- */
+const OPS=['+','−','×','÷'],ap=(x,o,c)=>o==='+'?x+c:o==='−'?x-c:o==='×'?x*c:x/c;let FG={o:'+',c:1,spec:null,done:false};
+function forgeInit(){$('#fctl').addEventListener('click',e=>{const b=e.target.closest('[data-o],[data-f]');if(!b)return;if(b.dataset.o)FG.o=b.dataset.o;else FG.c=cl(FG.c+ +b.dataset.f,1,30);fDraw()});fNew()}
+function forgeOpen(){fDraw()}
+function fNew(){const s=R(3,24),o=pick(OPS),c=o==='÷'?pick([2,3,4,6].filter(d=>s%d===0).concat([1]).slice(0,1)[0]||1):R(2,9);const r=ap(s,o,c);if(!Number.isInteger(r)||r<=0||c===1)return fNew();FG.spec={s,r,o};FG.o='+';FG.c=1;FG.done=false;
+  $('#fspec').innerHTML=`Build a one-step equation <b>x ○ c = ${r}</b> whose solution is <b>x = ${s}</b>${o==='×'||o==='÷'?' using × or ÷':''}.`;$('#ffb').className='fb';fDraw()}
+function fDraw(){const{o,c}=FG,L=o==='×'?`${c}x`:`x ${o} ${c}`,sol=o==='+'?FG.spec.r-c:o==='−'?FG.spec.r+c:o==='×'?FG.spec.r/c:FG.spec.r*c,bal=ap(FG.spec.s,o,c);
+  $('#fctl').innerHTML=OPS.map(x=>`<button class="btn" data-o="${x}" aria-pressed="${o===x}">${x}</button>`).join('')+`<div class="step"><label>c</label><button data-f="-1" aria-label="Decrease c">−</button><span>${c}</span><button data-f="1" aria-label="Increase c">+</button></div>`;
+  $('#fb').innerHTML=scale(L,FG.spec.r,(bal-FG.spec.r)/Math.max(1,FG.spec.r),{lab:`with x = ${FG.spec.s}: left side = ${fmt(bal,2)}`});$('#fsys').innerHTML=`<span>${L} = ${FG.spec.r}</span><small>solution: x = ${fmt(sol,2)}</small>`}
+$('#fnew').onclick=fNew;
+$('#fsub').onclick=()=>{const s=FG.spec,f=$('#ffb'),no=t=>{bad();f.className='fb show no';f.innerHTML='<b>Not yet.</b> '+t};if((s.o==='×'||s.o==='÷')&&!(FG.o==='×'||FG.o==='÷'))return no('Use × or ÷ for this one.');if(!near(ap(s.s,FG.o,FG.c),s.r))return no(`With x = ${s.s}, the left side is ${fmt(ap(s.s,FG.o,FG.c),2)}, not ${s.r}.`);
+  good();forged(!FG.done);FG.done=true;f.className='fb show ok';f.innerHTML=`<b>Balanced! +40 XP</b> Press New target for another.`};
+
+/* ---------- lab ---------- */
+let LB={o:'+',c:4,r:10,x:3};
+function ldraw(){const{o,c,r,x}=LB,L=o==='×'?`${c}x`:`x ${o} ${c}`,v=ap(x,o,c),sol=o==='+'?r-c:o==='−'?r+c:o==='×'?r/c:r*c;$('#lb').innerHTML=scale(`${L}`,r,(v-r)/Math.max(1,Math.abs(r)),{lab:`x = ${x}: ${fmt(v,2)} ${near(v,r)?'=':v>r?'>':'<'} ${r}`});
+  $('#lctl').innerHTML=OPS.map(q=>`<button class="btn" data-o="${q}" aria-pressed="${o===q}">${q}</button>`).join('')+[['c','c'],['r','right side'],['x','try x']].map(([k,l])=>`<div class="step"><label>${l}</label><button data-l="${k}" data-d="-1">−</button><span>${LB[k]}</span><button data-l="${k}" data-d="1">+</button></div>`).join('');
+  $('#lsum').innerHTML=`<span>${L} = ${r}</span><small>Solution: x = ${fmt(sol,3)} (inverse of ${o} is ${{'+':'−','−':'+','×':'÷','÷':'×'}[o]})</small>`}
+function labOpen(){ldraw()}
+$('#vLab').addEventListener('click',e=>{const t=e.target.closest('[data-o],[data-l]');if(!t)return;if(t.dataset.o)LB.o=t.dataset.o;else{const k=t.dataset.l;LB[k]=cl(LB[k]+ +t.dataset.d,k==='c'?1:-20,30)}ldraw()});
+
+
+/* ---------- save ---------- */
+let S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{},labbed:0};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const unlockAll=location.hash==='#unlock';
+const tot=()=>Object.values(S.stars).reduce((a,b)=>a+b,0);
+const rankOf=t=>RANKS.filter(r=>t>=r[0]).pop()[1];
+function stats(){const t=tot();$('#rank').textContent=rankOf(t);$('#stars').textContent=t+' / 36';$('#xp').textContent=S.xp;$('#fcount').textContent=S.forged;
+  const i=RANKS.findIndex(r=>r[1]===rankOf(t)),nx=RANKS[i+1],lo=RANKS[i][0];$('#xpfill').style.width=(nx?(t-lo)/(nx[0]-lo)*100:100)+'%';
+  $('#xpnext').textContent=nx?`${nx[0]-t} more star${nx[0]-t>1?'s':''} to ${nx[1]}`:'Top rank reached!';drawShelf()}
+/* ---------- badges ---------- */
+const BADGES=[['first','🎯','First Clear','Clear any level'],['flaw','💎','Flawless','3 stars on a level'],['nopeek','🙈','No Peeking','Clear 5 levels with no hints'],['sector','🏆','Sector Champ','3 stars on every level in a sector'],
+  ['boss','👑','Boss Beater','Clear a boss level'],['camp','🗺️','Campaign Complete','Clear all 12 levels'],['streak','🔥','On Fire','Arcade streak of 5'],['arc','⚡','Arcade 1,000','Score 1,000 in one run'],
+  ['forge','🔨','Forge Master','Build 3 orders in Forge'],['lab','🔬','Explorer','Visit the Lab'],['legend','🌟','Legend','Earn all 36 stars']];
+function drawShelf(){const n=BADGES.filter(b=>S.badges[b[0]]).length;$('#bcount').textContent=`${n} of ${BADGES.length}`;
+  $('#shelf').innerHTML=BADGES.map(([k,i,t,d])=>`<div class="bdg ${S.badges[k]?'on':'off'}" title="${d}"><i aria-hidden="true">${i}</i><div><b>${t}</b><span>${d}</span></div></div>`).join('')}
+function award(k){if(S.badges[k])return;const b=BADGES.find(x=>x[0]===k);S.badges[k]=1;S.xp+=25;save();
+  const t=document.createElement('div');t.className='toast';t.innerHTML=`<i aria-hidden="true">${b[1]}</i><div><b>Badge: ${b[2]}</b><small>${b[3]} · +25 XP</small></div>`;$('#toasts').appendChild(t);
+  tone(523,.12);tone(659,.12,.1);tone(784,.12,.2);tone(1047,.3,.3);setTimeout(()=>t.remove(),4200);stats()}
+function forged(first){if(first){S.forged++;S.xp+=40;save();stats();if(S.forged>=3)award('forge')}confetti(60)}
+/* ---------- effects ---------- */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function confetti(n=140){if(calm)return;const c=document.createElement('canvas');c.className='cf';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);const x=c.getContext('2d');
+  const cols=['#f5b400','#e8336a','#2f6fd6','#0b8a5a','#7a3e9d','#ff8a4c'],P=Array.from({length:n},()=>({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6+4,c:pick(cols),a:Math.random()*6}));let f=0;
+  (function step(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.45;p.x+=p.vx;p.y+=p.vy;p.a+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++f<110)requestAnimationFrame(step);else c.remove()})()}
+function shake(el){if(calm||!el)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')}
+function popAt(el,txt){if(calm||!el)return;const r=el.getBoundingClientRect(),d=document.createElement('div');d.className='pop';d.textContent=txt;d.style.left=(r.left+r.width/2-30)+'px';d.style.top=(r.top-10)+'px';document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}
+
+/* ---------- sound ---------- */
+let snd=true,AC;
+function tone(f,d,dl=0){if(!snd)return;try{AC=AC||new AudioContext();const t=AC.currentTime+dl,o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.13,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}}
+const good=()=>{tone(660,.12);tone(990,.2,.1)},bad=()=>tone(170,.28);
+$('#snd').onclick=()=>{snd=!snd;$('#snd').setAttribute('aria-pressed',snd);$('#snd').textContent='Sound '+(snd?'on':'off')};
+
+/* ---------- play ---------- */
+let PS=null;const pfb=$('#pfb');
+function startPlay(it,extra){PS=Object.assign({miss:0,hints:0,hi:0,done:false,pick:null},extra||{},{it});
+  const inp=it.inp||'num';$('#ptip').innerHTML=`<div class="q">${it.q}</div>`+(it.note?`<div style="margin-top:6px;color:var(--mut);font-size:15px">${it.note}</div>`:'');
+  $('#pans').hidden=inp!=='num';$('#av').value='';$('#avn').value='';$('#avd').value='';$('#aunit').textContent=it.unit||'';fracMode(false);$('#afb').hidden=!it.frac;$('#av').placeholder=it.frac?'2/3 or 0.5':'';
+  const cards=$('#pcards');cards.hidden=inp!=='choice';
+  if(inp==='choice'){PS.order=it.keep?it.opts.map((_,i)=>i):shuffle(it.opts.map((_,i)=>i));cards.innerHTML=PS.order.map(i=>`<button data-i="${i}" aria-pressed="false">${it.opts[i]}</button>`).join('')}
+  $('#hint').hidden=!!PS.arc;pfb.className='fb';
+  if(it.setup)it.setup();
+  if(inp==='num'&&PS.arc)setTimeout(()=>$('#av').focus(),30)}
+$('#pcards').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b||PS.done)return;PS.pick=+b.dataset.i;$$('#pcards button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(PS.arc)$('#lock').click()});
+function judge(it,v){if(it.check)return it.check(v);
+  if((it.inp||'num')==='choice')return v===it.ok?null:(it.fix?it.fix(v):'Not that one. Look again.');
+  return near(v,it.ans,it.tol||1e-6)?null:(it.fix?it.fix(v):'Not yet. Check your work.')}
+$('#lock').onclick=()=>{const P=PS;if(!P||P.done)return;const it=P.it,inp=it.inp||'num';let v,msg=null;
+  if(inp==='num'){if(!$('#afr').hidden){const n=num($('#avn').value),d=num($('#avd').value);v=n/d;if(isNaN(n)||isNaN(d)||d===0)msg='Type a number.'}else{v=num($('#av').value);if(isNaN(v))msg='Type a number.'}}
+  else if(inp==='choice'){v=P.pick;if(v==null)msg='Choose an answer first.'}
+  if(!msg)msg=judge(it,v);
+  if(msg){if(msg!=='Type a number.'&&msg!=='Choose an answer first.'){P.miss++;bad();shake($('#vPlay .duo'));if(P.arc)arcMiss()}pfb.className='fb show no';pfb.innerHTML='<b>Not yet.</b> '+msg;return}
+  P.done=true;good();if(it.onSolve)it.onSolve();P.arc?arcWin():campWin()};
+['#av','#avn','#avd'].forEach(s=>$(s).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#lock').click()}}));
+function fracMode(on){$('#afr').hidden=!on;$('#av').hidden=on;$('#afb').textContent=on?'Type a decimal':'Type a fraction';if(on)setTimeout(()=>$('#avn').focus(),20)}
+$('#afb').onclick=()=>fracMode($('#afr').hidden);
+$('#hint').onclick=()=>{const it=PS.it,h=it.hints||['Read the problem again and use the board.'];const i=Math.min(PS.hi,h.length-1);PS.hi++;PS.hints++;if(it.onHint)it.onHint(i);pfb.className='fb show hint';pfb.innerHTML=`<b>Hint ${i+1}:</b> ${h[i]}`};
+
+/* ---------- campaign ---------- */
+function drawMap(){$('#map').innerHTML=SECT.map(([t,d],si)=>{const ss=[0,1,2].reduce((a,j)=>a+(S.stars[si*3+j]||0),0);return`<div class="sec"><h2>${t}<span class="prog">★ ${ss}/9 ${S.chests[si]?'· 🎁 bonus claimed':'· 🎁 clear all 3 for +100 XP'}</span></h2><p>${d}</p><div class="lvls">${LV.slice(si*3,si*3+3).map((L0,j)=>{const i=si*3+j,st=S.stars[i]||0,open=unlockAll||i===0||(S.stars[i-1]||0)>0;
+  return`<button class="lv${j===2?' boss':''}" data-i="${i}" ${open?'':'disabled'}><span class="n">Level ${i+1}${j===2?' · <span class="bt">👑 Boss</span>':''}${open?'':' · 🔒'}</span><span class="t">${L0.n}</span><span class="s">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></span></button>`}).join('')}</div></div>`}).join('')}
+$('#map').addEventListener('click',e=>{const b=e.target.closest('.lv');if(b&&!b.disabled)openLevel(+b.dataset.i)});
+function openLevel(i){const L0=LV[i];view('vPlay');$('#back').textContent='← Map';$('#arcbar').classList.remove('on');$('#ptag').textContent=`Level ${i+1} · ${SECT[Math.floor(i/3)][0]}`;$('#pname').textContent=L0.n;startPlay(L0,{lvl:i})}
+function campWin(){const i=PS.lvl,boss=i%3===2,st=1+(PS.miss===0)+(PS.hints===0),old=S.stars[i]||0,r0=rankOf(tot());let gain=Math.max(0,st-old)*50*(boss?2:1);S.stars[i]=Math.max(old,st);
+  const si=Math.floor(i/3);let chest='';if(!S.chests[si]&&[0,1,2].every(j=>S.stars[si*3+j])){S.chests[si]=1;gain+=100;chest=`<div class="rankup">🎁 Sector cleared! +100 XP bonus</div>`}
+  S.xp+=gain;if(!PS.hints)S.nohint++;save();const r1=rankOf(tot());stats();drawMap();
+  award('first');if(st===3)award('flaw');if(S.nohint>=5)award('nopeek');if(boss)award('boss');if([0,1,2,3].some(k=>[0,1,2].every(j=>S.stars[k*3+j]===3)))award('sector');if(LV.every((_,k)=>S.stars[k]))award('camp');if(tot()>=36)award('legend');
+  const up=r1!==r0?`<div class="rankup">⬆️ Rank up! You are now a <b>${r1}</b>.</div>`:'';confetti(up||chest?220:st===3?140:70);
+  overlay(`<h2>${boss?'👑 Boss beaten!':WIN}</h2><div class="big">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></div><p>${PS.miss?'Solved with '+PS.miss+' miss'+(PS.miss>1?'es':''):'First try'}${PS.hints?' · '+PS.hints+' hint'+(PS.hints>1?'s':''):''}${gain?' · +'+gain+' XP'+(boss&&gain?' (boss ×2)':''):''}</p>${up}${chest}${PS.it.why?`<div class="sum">${PS.it.why}</div>`:''}
+  <div class="acts"><button class="btn" data-o="again">Replay</button><button class="btn" data-o="map">Map</button>${i<11?'<button class="btn go" data-o="next">Next level</button>':''}</div>`)}
+
+/* ---------- arcade ---------- */
+let AS=null;
+function arcIntro(){overlay(`<h2>Arcade</h2><p>90 seconds. ${ARC_RULES}<br>Each one is worth 100 points plus 50 for every answer in your streak. A wrong answer costs 5 seconds.</p><p>Best score: <b>${S.best}</b></p><div class="acts"><button class="btn" data-o="map">Not now</button><button class="btn go" data-o="arcgo">Start</button></div>`)}
+function arcStart(){if(calm){arcGo();return}let n=3;ov.hidden=false;$('#ovc').style.background='transparent';$('#ovc').style.boxShadow='none';const tick=()=>{$('#ovc').innerHTML=`<div class="cd">${n||'Go!'}</div>`;tone(n?440:880,.15);if(n--<1)setTimeout(()=>{ov.hidden=true;$('#ovc').style.background='';$('#ovc').style.boxShadow='';arcGo()},500);else setTimeout(tick,700)};tick()}
+function arcGo(){clearInterval(AS&&AS.iv);AS={score:0,streak:0,n:0,end:Date.now()+90000};view('vPlay');$('#back').textContent='End run';$('#arcbar').classList.add('on');$('#ptag').textContent='Arcade';arcNext();
+  AS.iv=setInterval(()=>{const t=Math.max(0,Math.ceil((AS.end-Date.now())/1000));$('#atime').textContent=t;$('#atime').parentElement.classList.toggle('hurry',t<=10);if(t<=0)arcEnd()},200);arcHud()}
+function arcNext(){AS.n++;$('#pname').textContent=ARC_NAME+' '+AS.n;startPlay(arcItem(),{arc:true})}
+function arcHud(){$('#ascore').textContent=AS.score;$('#astreak').textContent=(AS.streak>=3?'🔥 ':'')+'×'+(AS.streak+1);$('#astreak').parentElement.classList.toggle('hot',AS.streak>=3)}
+function arcWin(){const pts=100+50*AS.streak;AS.score+=pts;AS.streak++;arcHud();popAt($('#ascore'),'+'+pts);if(AS.streak>=5)award('streak');if(AS.score>=1000)award('arc');if(AS.streak===5||AS.streak===10)confetti(50);pfb.className='fb show ok';pfb.innerHTML='<b>Correct!</b> '+(PS.it.quick||'')+' Next…';setTimeout(()=>{if(AS&&Date.now()<AS.end)arcNext()},900)}
+function arcMiss(){AS.streak=0;AS.end-=5000;arcHud()}
+function arcEnd(){if(!AS)return;clearInterval(AS.iv);const sc=AS.score,nb=sc>S.best,gain=Math.floor(sc/20);if(nb)S.best=sc;S.xp+=gain;save();stats();AS=null;
+  if(nb&&sc)confetti(160);overlay(`<h2>${nb&&sc?'🏅 New record!':'Time!'}</h2><div class="big" style="letter-spacing:0">${sc}</div><p>${nb?'New best score!':'Best: '+S.best} · +${gain} XP</p><div class="acts"><button class="btn" data-o="map">Map</button><button class="btn go" data-o="arcgo">Play again</button></div>`)}
+
+/* ---------- navigation ---------- */
+const VIEWS=['vMap','vPlay','vForge','vLab'];
+function view(v){VIEWS.forEach(x=>$('#'+x).hidden=x!==v);window.scrollTo({top:0})}
+function tabSel(v){$$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v))}
+$$('.tab').forEach(t=>t.onclick=()=>{if(AS){clearInterval(AS.iv);AS=null}const v=t.dataset.v;tabSel(v);
+  if(v==='map'){drawMap();view('vMap')}else if(v==='forge'){view('vForge');forgeOpen()}else if(v==='lab'){view('vLab');labOpen();award('lab')}else{view('vMap');arcIntro()}});
+$('#back').onclick=()=>{if(AS){arcEnd();return}tabSel('map');drawMap();view('vMap')};
+const ov=$('#ov');function overlay(h){$('#ovc').innerHTML=h;ov.hidden=false;const b=ov.querySelector('.btn.go')||ov.querySelector('.btn');if(b)b.focus()}
+ov.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;ov.hidden=true;const o=b.dataset.o;
+  if(o==='next')openLevel(PS.lvl+1);else if(o==='again')openLevel(PS.lvl);else if(o==='arcgo'){tabSel('arc');arcStart()}else{tabSel('map');drawMap();view('vMap')}});
+$('#rs').onclick=()=>{S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{},labbed:0};save();stats();drawMap()};
+stats();drawMap();forgeInit();
+
+}
+</script>
+</body>
+</html>

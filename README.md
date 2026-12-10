@@ -52,6 +52,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.6C - Match Maker: Tables, Graphs and Equations** | 6.6C | [Play](https://srajulietorres.github.io/Sandboxes/6-6c-match-maker.html) |
 | **6.7A - Order Up: Order of Operations and Prime Factorization** | 6.7A | [Play](https://srajulietorres.github.io/Sandboxes/6-7a-order-up.html) |
 | **6.7D - Same Thing: Equivalent Expressions** | 6.7D | [Play](https://srajulietorres.github.io/Sandboxes/6-7d-same-thing.html) |
+| **6.8D - Build Zone: Area and Volume** | 6.8D | [Play](https://srajulietorres.github.io/Sandboxes/6-8d-build-zone.html) |
+| **6.10A - Balance It: One-Step Equations and Inequalities** | 6.10A | [Play](https://srajulietorres.github.io/Sandboxes/6-10a-balance-it.html) |
+| **6.11A - Quadrant Quest: Graphing Points in Four Quadrants** | 6.11A | [Play](https://srajulietorres.github.io/Sandboxes/6-11a-quadrant-quest.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
