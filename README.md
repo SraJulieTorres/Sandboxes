@@ -57,6 +57,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.11A - Quadrant Quest: Graphing Points in Four Quadrants** | 6.11A | [Play](https://srajulietorres.github.io/Sandboxes/6-11a-quadrant-quest.html) |
 | **6.12D - Category Count: Summarizing Categorical Data** | 6.12D | [Play](https://srajulietorres.github.io/Sandboxes/6-12d-category-count.html) |
 | **6.13A - Stat Tracker: Numeric Data Displays and Summaries** | 6.13A | [Play](https://srajulietorres.github.io/Sandboxes/6-13a-stat-tracker.html) |
+| **G.2B - Coordinate Proof: Distance, Midpoint and Slope** | G.2B | [Play](https://srajulietorres.github.io/Sandboxes/g-2b-coordinate-proof.html) |
+| **G.3A - Transform Code: Transformations in Coordinate Notation** | G.3A | [Play](https://srajulietorres.github.io/Sandboxes/g-3a-transform-code.html) |
+| **G.5A - Angle Chaser: Angle Relationships** | G.5A | [Play](https://srajulietorres.github.io/Sandboxes/g-5a-angle-chaser.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
