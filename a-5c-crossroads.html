@@ -129,7 +129,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
 <header class="top"><div class="in">
   <div class="hd">
     <div><span class="teks">A.5C · A.2I · A.3F</span><h1>Crossroads</h1><div class="sub">Every system of two lines tells a story about where they meet. Find the crossing, prove it works in both equations, and know when the lines never meet or never part.</div></div>
-    <div class="stats"><div class="st"><small>Rank</small><b id="rank">Traveler</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
+    <div class="stats"><div class="st"><small>Rank</small><b id="rank">Crossroads Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
   <nav class="tabs" role="tablist"><button class="tab" role="tab" data-v="map" aria-selected="true">Campaign</button><button class="tab" role="tab" data-v="arc" aria-selected="false">Arcade</button><button class="tab" role="tab" data-v="forge" aria-selected="false">Forge</button><button class="tab" role="tab" data-v="lab" aria-selected="false">Lab</button></nav>
@@ -234,7 +234,7 @@ try{const s=JSON.parse(localStorage.getItem(KEY));if(s)S=Object.assign(S,s)}catc
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const unlockAll=location.hash==='#unlock';
 const tot=()=>Object.values(S.stars).reduce((a,b)=>a+b,0);
-const RANKS=[[0,'Traveler'],[6,'Trail Reader'],[14,'Pathfinder'],[24,'Crossing Guard'],[32,'Navigator'],[36,'Crossroads Legend']];
+const RANKS=[[0,'Crossroads Rookie'],[6,'Crossroads Apprentice'],[14,'Crossroads Pro'],[24,'Crossroads Expert'],[32,'Crossroads Master'],[36,'Crossroads Legend']];
 const rankOf=t=>RANKS.filter(r=>t>=r[0]).pop()[1];
 function stats(){const t=tot();$('#rank').textContent=rankOf(t);$('#stars').textContent=t+' / 36';$('#xp').textContent=S.xp;$('#fcount').textContent=S.forged;
   const i=RANKS.findIndex(r=>r[1]===rankOf(t)),nx=RANKS[i+1],lo=RANKS[i][0];$('#xpfill').style.width=(nx?(t-lo)/(nx[0]-lo)*100:100)+'%';

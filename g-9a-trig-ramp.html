@@ -135,7 +135,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
 <header class="top"><div class="in">
   <div class="hd">
     <div><span class="teks">G.9A</span><h1>Trig Ramp</h1><div class="sub">Name the sides from the angle, pick the right ratio, and solve. Sine, cosine and tangent turn one angle and one side into every other measurement.</div></div>
-    <div class="stats"><div class="st"><small>Rank</small><b id="rank">Ramp Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
+    <div class="stats"><div class="st"><small>Rank</small><b id="rank">Trig Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
   <nav class="tabs" role="tablist"><button class="tab" role="tab" data-v="map" aria-selected="true">Campaign</button><button class="tab" role="tab" data-v="arc" aria-selected="false">Arcade</button><button class="tab" role="tab" data-v="forge" aria-selected="false">Forge</button><button class="tab" role="tab" data-v="lab" aria-selected="false">Lab</button></nav>
@@ -204,7 +204,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
 <div class="ov" id="ov" hidden><div class="ovc" id="ovc" role="dialog" aria-modal="true"></div></div>
 <script>
 {
-const KEY='trigramp-v2',WIN='Triangle solved!',ARC_RULES='Find sides and angles. Round to the nearest tenth.',ARC_NAME='Triangle';
+const KEY='trigramp-v2',RANKS=[[0,'Trig Rookie'],[6,'Trig Apprentice'],[14,'Trig Pro'],[24,'Trig Expert'],[32,'Trig Master'],[36,'Trig Legend']],WIN='Triangle solved!',ARC_RULES='Find sides and angles. Round to the nearest tenth.',ARC_NAME='Triangle';
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[R(0,a.length-1)];
@@ -215,7 +215,6 @@ const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
 
 
-const RANKS=[[0,'Ramp Rookie'],[6,'Side Namer'],[14,'Ratio Ranger'],[24,'Angle Hunter'],[32,'Trig Pro'],[36,'Trig Ramp Legend']];
 const SECT=[['Sector 1 · Name the ratios','Label each side from θ, then match sine, cosine and tangent.'],['Sector 2 · Find a side','Pick the ratio that uses what you know and what you want.'],['Sector 3 · Hypotenuse and the real world','Divide when the unknown is on the bottom. Ladders and shadows.'],['Sector 4 · Find the angle','Inverse ratios turn a ratio back into an angle.']];
 const rad=d=>d*Math.PI/180,deg=r=>r*180/Math.PI,sn=d=>Math.sin(rad(d)),cs=d=>Math.cos(rad(d)),tn=d=>Math.tan(rad(d));
 
