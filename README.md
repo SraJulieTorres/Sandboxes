@@ -66,6 +66,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **G.11B - Shape Shop: Areas of Composite Figures with Polygons and Sectors** | G.11B | [Play](https://srajulietorres.github.io/Sandboxes/g-11b-shape-shop.html) |
 | **G.12B - Arc Angle: Arc Length and Radians** | G.12B | [Play](https://srajulietorres.github.io/Sandboxes/g-12b-arc-angle.html) |
 | **G.13C - Target Practice: Geometric Probability** | G.13C | [Play](https://srajulietorres.github.io/Sandboxes/g-13c-target-practice.html) |
+| **2A.2A - Parent Parade: Key Attributes of Parent Functions** | 2A.2A | [Play](https://srajulietorres.github.io/Sandboxes/2a-2a-parent-parade.html) |
+| **2A.2B - Flip Side: Inverse Functions** | 2A.2B | [Play](https://srajulietorres.github.io/Sandboxes/2a-2b-flip-side.html) |
+| **2A.4F - Root Rescue: Quadratic and Square Root Equations** | 2A.4F | [Play](https://srajulietorres.github.io/Sandboxes/2a-4f-root-rescue.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
