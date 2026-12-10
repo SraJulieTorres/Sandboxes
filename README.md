@@ -63,6 +63,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **G.6B - Congruence Court: Proving Triangles Congruent** | G.6B | [Play](https://srajulietorres.github.io/Sandboxes/g-6b-congruence-court.html) |
 | **G.7A - Similar Sleuth: Similarity and Dilations** | G.7A | [Play](https://srajulietorres.github.io/Sandboxes/g-7a-similar-sleuth.html) |
 | **G.9B - Special Rights: 30-60-90, 45-45-90 and Pythagorean Triples** | G.9B | [Play](https://srajulietorres.github.io/Sandboxes/g-9b-special-rights.html) |
+| **G.11B - Shape Shop: Areas of Composite Figures with Polygons and Sectors** | G.11B | [Play](https://srajulietorres.github.io/Sandboxes/g-11b-shape-shop.html) |
+| **G.12B - Arc Angle: Arc Length and Radians** | G.12B | [Play](https://srajulietorres.github.io/Sandboxes/g-12b-arc-angle.html) |
+| **G.13C - Target Practice: Geometric Probability** | G.13C | [Play](https://srajulietorres.github.io/Sandboxes/g-13c-target-practice.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
