@@ -27,6 +27,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.4B - Unit Rate Run: Proportional Relationships** | 8.4B | [Play](https://srajulietorres.github.io/Sandboxes/8-4b-unit-rate-run.html) |
 | **8.5G - Function Finder: Identifying Functions** | 8.5G | [Play](https://srajulietorres.github.io/Sandboxes/8-5g-function-finder.html) |
 | **8.5D - Trend Setter: Trend Lines and Predictions** | 8.5D | [Play](https://srajulietorres.github.io/Sandboxes/8-5d-trend-setter.html) |
+| **8.10C - Shape Shifter: Transformations on the Plane** | 8.10C | [Play](https://srajulietorres.github.io/Sandboxes/8-10c-shape-shifter.html) |
+| **8.3C - Zoom Lab: Dilations on the Plane** | 8.3C | [Play](https://srajulietorres.github.io/Sandboxes/8-3c-zoom-lab.html) |
+| **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
 
