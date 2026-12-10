@@ -46,6 +46,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.2D - Line Up: Ordering Rational Numbers** | 6.2D | [Play](https://srajulietorres.github.io/Sandboxes/6-2d-line-up.html) |
 | **6.3E - Fraction Factory: Multiplying and Dividing Rational Numbers** | 6.3E | [Play](https://srajulietorres.github.io/Sandboxes/6-3e-fraction-factory.html) |
 | **6.4B - Ratio Ranch: Ratios and Rates** | 6.4B | [Play](https://srajulietorres.github.io/Sandboxes/6-4b-ratio-ranch.html) |
+| **6.4G - Same Value: Fractions, Decimals and Percents** | 6.4G | [Play](https://srajulietorres.github.io/Sandboxes/6-4g-same-value.html) |
+| **6.4H - Unit Swap: Converting Units of Measure** | 6.4H | [Play](https://srajulietorres.github.io/Sandboxes/6-4h-unit-swap.html) |
+| **6.5B - Percent Power: Part, Whole and Percent** | 6.5B | [Play](https://srajulietorres.github.io/Sandboxes/6-5b-percent-power.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
