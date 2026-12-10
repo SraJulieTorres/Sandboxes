@@ -49,6 +49,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.4G - Same Value: Fractions, Decimals and Percents** | 6.4G | [Play](https://srajulietorres.github.io/Sandboxes/6-4g-same-value.html) |
 | **6.4H - Unit Swap: Converting Units of Measure** | 6.4H | [Play](https://srajulietorres.github.io/Sandboxes/6-4h-unit-swap.html) |
 | **6.5B - Percent Power: Part, Whole and Percent** | 6.5B | [Play](https://srajulietorres.github.io/Sandboxes/6-5b-percent-power.html) |
+| **6.6C - Match Maker: Tables, Graphs and Equations** | 6.6C | [Play](https://srajulietorres.github.io/Sandboxes/6-6c-match-maker.html) |
+| **6.7A - Order Up: Order of Operations and Prime Factorization** | 6.7A | [Play](https://srajulietorres.github.io/Sandboxes/6-7a-order-up.html) |
+| **6.7D - Same Thing: Equivalent Expressions** | 6.7D | [Play](https://srajulietorres.github.io/Sandboxes/6-7d-same-thing.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
