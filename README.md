@@ -38,6 +38,11 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **7.5C - Scale Match: Similar Shapes and Scale Drawings** | 7.5C | [Play](https://srajulietorres.github.io/Sandboxes/7-5c-scale-match.html) |
 | **7.9A - Pack It: Volume of Prisms and Pyramids** | 7.9A | [Play](https://srajulietorres.github.io/Sandboxes/7-9a-pack-it.html) |
 | **7.9B - Circle Works: Circumference and Area** | 7.9B | [Play](https://srajulietorres.github.io/Sandboxes/7-9b-circle-works.html) |
+| **7.9C - Floor Plan: Area of Composite Figures** | 7.9C | [Play](https://srajulietorres.github.io/Sandboxes/7-9c-floor-plan.html) |
+| **7.6G - Graph Detective: Bar Graphs, Dot Plots and Circle Graphs** | 7.6G | [Play](https://srajulietorres.github.io/Sandboxes/7-6g-graph-detective.html) |
+| **7.6H - Crystal Ball: Predictions from Probability** | 7.6H | [Play](https://srajulietorres.github.io/Sandboxes/7-6h-crystal-ball.html) |
+| **7.6I - Chance Lab: Experimental and Theoretical Probability** | 7.6I | [Play](https://srajulietorres.github.io/Sandboxes/7-6i-chance-lab.html) |
+| **7.12A - Data Duel: Comparing Two Groups** | 7.12A | [Play](https://srajulietorres.github.io/Sandboxes/7-12a-data-duel.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
