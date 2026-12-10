@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandboxes · Interactive Math</title>
+<style>
+:root{--bg:#fff;--ink:#12131a;--mut:#575c70;--line:#dcdfe9;--brand:#4630eb;--card:#f4f4fb}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1016;--ink:#eef0f7;--mut:#a5aabf;--line:#2b2f3f;--brand:#5a46f5;--card:#161925}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{background:var(--brand);color:#fff;padding:32px max(5vw,16px)}
+h1{margin:0;font-size:clamp(32px,6vw,48px)}
+header p{margin:6px 0 0;opacity:.9}
+main{max-width:1000px;margin:0 auto;padding:28px max(5vw,16px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px 18px}
+a.card:hover,a.card:focus-visible{border-color:var(--brand)}
+.tag{font-size:13px;color:var(--mut)}
+.card h2{margin:4px 0 6px;font-size:21px}
+.card p{margin:0;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>Sandboxes</h1><p>Interactive math games and explorations.</p></header>
+<main><div class="grid">
+<a class="card" href="box-it.html"><div class="tag">Algebra I · A.2A, A.6A, A.9A</div><h2>Box It: Domain and Range</h2><p>Fit every graph in a room: walls are the domain, the floor and ceiling are the range.</p></a>
+</div></main>
+</body>
+</html>
