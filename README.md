@@ -24,6 +24,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.9C - Growth Code: Writing Exponential Functions** | A.9C | [Play](https://srajulietorres.github.io/Sandboxes/a-9c-growth-code.html) |
 | **A.10E - Factor Factory: Factoring Trinomials** | A.10E | [Play](https://srajulietorres.github.io/Sandboxes/a-10e-factor-factory.html) |
 | **A.11B - Power Up: Laws of Exponents** | A.11B | [Play](https://srajulietorres.github.io/Sandboxes/a-11b-power-up.html) |
+| **8.4B - Unit Rate Run: Proportional Relationships** | 8.4B | [Play](https://srajulietorres.github.io/Sandboxes/8-4b-unit-rate-run.html) |
+| **8.5G - Function Finder: Identifying Functions** | 8.5G | [Play](https://srajulietorres.github.io/Sandboxes/8-5g-function-finder.html) |
+| **8.5D - Trend Setter: Trend Lines and Predictions** | 8.5D | [Play](https://srajulietorres.github.io/Sandboxes/8-5d-trend-setter.html) |
 
 ## A.2A - Box It: Domain and Range
 
