@@ -106,6 +106,8 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.10B - Keep or Change: Transformations and Congruence** | 8.10B | [Play](https://srajulietorres.github.io/Sandboxes/8-10b-keep-or-change.html) |
 | **8.11B - MAD Spread: Mean Absolute Deviation** | 8.11B | [Play](https://srajulietorres.github.io/Sandboxes/8-11b-mad-spread.html) |
 | **8.12A - Money Moves: Credit, Investing and College Savings** | 8.12A | [Play](https://srajulietorres.github.io/Sandboxes/8-12a-money-moves.html) |
+| **A.2B - Line Writer: Slopes and Equations of Lines** | A.2B | [Play](https://srajulietorres.github.io/Sandboxes/a-2b-line-writer.html) |
+| **A.2E - Parallel Park: Parallel and Perpendicular Lines** | A.2E | [Play](https://srajulietorres.github.io/Sandboxes/a-2e-parallel-park.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
