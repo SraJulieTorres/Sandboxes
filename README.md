@@ -112,6 +112,8 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.3H - Double Shade: Systems of Linear Inequalities** | A.3H | [Play](https://srajulietorres.github.io/Sandboxes/a-3h-double-shade.html) |
 | **A.4A - Fit Lab: Correlation, Causation and Lines of Fit** | A.4A | [Play](https://srajulietorres.github.io/Sandboxes/a-4a-fit-lab.html) |
 | **A.5B - Flip Side: Solving Linear Inequalities** | A.5B | [Play](https://srajulietorres.github.io/Sandboxes/a-5b-flip-side.html) |
+| **A.6B - Vertex Vault: Writing Quadratics in Vertex Form** | A.6B | [Play](https://srajulietorres.github.io/Sandboxes/a-6b-vertex-vault.html) |
+| **A.6C - Zero In: Factors, Zeros and Quadratic Equations** | A.6C | [Play](https://srajulietorres.github.io/Sandboxes/a-6c-zero-in.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
