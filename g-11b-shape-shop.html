@@ -132,13 +132,13 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 4
 .cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
 .rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
 canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
-.board svg{display:block;width:100%;height:auto}.tb{border-collapse:collapse;margin:6px auto;font-size:15px}.tb td{border:1.5px solid var(--line);padding:6px 12px}.ctrl .btn{font-size:14px;padding:0 10px}</style>
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}.board svg{display:block;width:100%;height:auto}.tb{border-collapse:collapse;margin:6px auto;font-size:15px}.tb td{border:1.5px solid var(--line);padding:6px 12px}.ctrl .btn{font-size:14px;padding:0 10px}</style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
   <div class="hd">
-    <div><span class="teks">G.11B · G.11A</span><h1>Shape Shop</h1><div class="sub">Kites, regular polygons, sectors and the shapes they build. Find areas with diagonals, apothems and central angles.</div></div>
+    <div><div class="kinds"><span class="teks">G.11B · G.11A</span></div><h1>Shape Shop</h1><div class="sub">Kites, regular polygons, sectors and the shapes they build. Find areas with diagonals, apothems and central angles.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Shape Shop Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>

@@ -132,14 +132,14 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 4
 .cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
 .rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
 canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
-.roots{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:21px;font-weight:800;background:var(--card);border-radius:14px;padding:10px 12px}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}.roots{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:21px;font-weight:800;background:var(--card);border-radius:14px;padding:10px 12px}
 .roots .btn{font-size:15px}.roots .btn[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}</style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
   <div class="hd">
-    <div><span class="teks">A.8A · A.7A</span><h1>Root Hunter</h1><div class="sub">Every quadratic equation hides up to two solutions. Hunt them with square roots, factoring, completing the square, or the quadratic formula.</div></div>
+    <div><div class="kinds"><span class="teks kr">Readiness · A.8A · A.7A</span></div><h1>Root Hunter</h1><div class="sub">Every quadratic equation hides up to two solutions. Hunt them with square roots, factoring, completing the square, or the quadratic formula.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Root Hunter Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
@@ -152,7 +152,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
   <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
   <div class="shelf" id="shelf"></div>
   <div id="map"></div>
-  <details class="tn"><summary>For teachers</summary><ul><li>Readiness standard A.8A: solve quadratic equations having real solutions by factoring, taking square roots, completing the square and applying the quadratic formula.</li><li>Each sector practices one method: square roots, factoring (including a ≠ 1), completing the square (including irrational and no-real-solution cases) and the quadratic formula, ending with a projectile problem where only the positive root makes sense.</li><li>Students enter both solutions in any order, with a/b fraction entry, or press No real solutions. The graph of the related function appears when they are right, linking solutions to x-intercepts (A.7A).</li><li>Arcade gives fast factorable equations. Forge has students set a, b and c to build equations with given solutions, one solution or none. Lab shows the discriminant and the formula step by step.</li>
+  <details class="tn"><summary>For teachers</summary><ul><li><b>STAAR designation: A.8A is a readiness standard; A.7A is a readiness standard.</b></li><li>Readiness standard A.8A: solve quadratic equations having real solutions by factoring, taking square roots, completing the square and applying the quadratic formula.</li><li>Each sector practices one method: square roots, factoring (including a ≠ 1), completing the square (including irrational and no-real-solution cases) and the quadratic formula, ending with a projectile problem where only the positive root makes sense.</li><li>Students enter both solutions in any order, with a/b fraction entry, or press No real solutions. The graph of the related function appears when they are right, linking solutions to x-intercepts (A.7A).</li><li>Arcade gives fast factorable equations. Forge has students set a, b and c to build equations with given solutions, one solution or none. Lab shows the discriminant and the formula step by step.</li>
     <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
     <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
   </ul><button class="lnk" id="rs">Reset my progress</button></details>

@@ -132,7 +132,7 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 4
 .cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
 .rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
 canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
-:root{--xb:#5f3dc4}@media (prefers-color-scheme:dark){:root{--xb:#9775fa}}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}:root{--xb:#5f3dc4}@media (prefers-color-scheme:dark){:root{--xb:#9775fa}}
 .board svg{display:block;width:100%;height:auto}
 .bigeq{font-size:clamp(22px,3vw,30px);font-weight:800;text-align:center;padding:6px 0 4px}
 .mv{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--card);border-radius:14px;padding:10px 12px;margin-top:10px}
@@ -145,7 +145,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
 <header class="top"><div class="in">
   <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
   <div class="hd">
-    <div><span class="teks">A.5A · 8.8C</span><h1>Balance Master</h1><div class="sub">An equation is a balanced scale. Whatever you do to one side, do to the other, and strip it down until x stands alone.</div></div>
+    <div><div class="kinds"><span class="teks kr">Readiness · A.5A · 8.8C</span></div><h1>Balance Master</h1><div class="sub">An equation is a balanced scale. Whatever you do to one side, do to the other, and strip it down until x stands alone.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Balance Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
@@ -158,7 +158,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
   <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
   <div class="shelf" id="shelf"></div>
   <div id="map"></div>
-  <details class="tn"><summary>For teachers</summary><ul><li>Readiness standard A.5A: solve linear equations in one variable, including those that need the distributive property and those with variables on both sides.</li><li>Students solve by choosing moves (distribute, add, subtract, multiply, divide) that the game applies to both sides. The scale shows x-blocks and unit counters for small integers, and every move is logged so students can see their steps.</li><li>Sector 1 is two-step equations (including a fractional coefficient). Sector 2 uses the distributive property. Sector 3 has variables on both sides. Sector 4 has an identity, a contradiction, and a cost comparison.</li><li>Arcade gives fast equations to solve, with the moves available. Forge has students build ax + b = cx + d to meet an order (a given solution, no solution, or infinitely many). Lab has preset equations and a substitution checker.</li>
+  <details class="tn"><summary>For teachers</summary><ul><li><b>STAAR designation: A.5A is a readiness standard; 8.8C is a readiness standard.</b></li><li>Readiness standard A.5A: solve linear equations in one variable, including those that need the distributive property and those with variables on both sides.</li><li>Students solve by choosing moves (distribute, add, subtract, multiply, divide) that the game applies to both sides. The scale shows x-blocks and unit counters for small integers, and every move is logged so students can see their steps.</li><li>Sector 1 is two-step equations (including a fractional coefficient). Sector 2 uses the distributive property. Sector 3 has variables on both sides. Sector 4 has an identity, a contradiction, and a cost comparison.</li><li>Arcade gives fast equations to solve, with the moves available. Forge has students build ax + b = cx + d to meet an order (a given solution, no solution, or infinitely many). Lab has preset equations and a substitution checker.</li>
     <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
     <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
   </ul><button class="lnk" id="rs">Reset my progress</button></details>

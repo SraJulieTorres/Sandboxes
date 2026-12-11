@@ -132,14 +132,14 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 4
 .cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
 .rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
 canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
-:root{--water:#4dabf7}.board svg{display:block;width:100%;height:auto}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}:root{--water:#4dabf7}.board svg{display:block;width:100%;height:auto}
 .tb{border-collapse:collapse;margin:6px auto;font-size:15px}.tb th,.tb td{border:1.5px solid var(--line);padding:6px 10px;text-align:center}.tb th{background:var(--card)}</style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
   <div class="hd">
-    <div><span class="teks">8.7A · 8.6A · 8.6B</span><h1>Volume Vault</h1><div class="sub">How much does it hold? Fill cylinders, cones and spheres, and find out why a cone is one third of a cylinder.</div></div>
+    <div><div class="kinds"><span class="teks kr">Readiness · 8.7A</span> <span class="teks ks">Supporting · 8.6A</span> <span class="teks">Also · 8.6B</span></div><h1>Volume Vault</h1><div class="sub">How much does it hold? Fill cylinders, cones and spheres, and find out why a cone is one third of a cylinder.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Volume Vault Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
@@ -152,7 +152,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
   <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
   <div class="shelf" id="shelf"></div>
   <div id="map"></div>
-  <details class="tn"><summary>For teachers</summary><ul><li>Readiness standard 8.7A: solve problems involving the volume of cylinders, cones and spheres. Also supports 8.6A and 8.6B (the cylinder–cone relationship).</li><li>Sector 1 is cylinders (including a diameter and a missing height), Sector 2 cones (including how many cones fill a cylinder), Sector 3 spheres and a hemisphere, and Sector 4 composite solids, comparisons and a fill-rate problem.</li><li>Answers using π ≈ 3.14 or the calculator's π are both accepted. Solids fill with water when the answer is right. Feedback catches using the diameter as the radius, forgetting the 1/3, and 2r instead of r².</li><li>Arcade gives fast volumes. Forge has students choose a radius and height to hit a target volume within 5%. Lab shows a cone, cylinder and sphere with the same radius and their volume ratios.</li>
+  <details class="tn"><summary>For teachers</summary><ul><li><b>STAAR designation: 8.7A is a readiness standard; 8.6A is a supporting standard.</b></li><li>Readiness standard 8.7A: solve problems involving the volume of cylinders, cones and spheres. Also supports 8.6A and 8.6B (the cylinder–cone relationship).</li><li>Sector 1 is cylinders (including a diameter and a missing height), Sector 2 cones (including how many cones fill a cylinder), Sector 3 spheres and a hemisphere, and Sector 4 composite solids, comparisons and a fill-rate problem.</li><li>Answers using π ≈ 3.14 or the calculator's π are both accepted. Solids fill with water when the answer is right. Feedback catches using the diameter as the radius, forgetting the 1/3, and 2r instead of r².</li><li>Arcade gives fast volumes. Forge has students choose a radius and height to hit a target volume within 5%. Lab shows a cone, cylinder and sphere with the same radius and their volume ratios.</li>
     <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
     <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
   </ul><button class="lnk" id="rs">Reset my progress</button></details>

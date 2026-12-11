@@ -132,14 +132,14 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 4
 .cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
 .rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
 canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
-.tb{border-collapse:collapse;margin:8px auto;font-size:19px}.tb th,.tb td{border:1.5px solid var(--line);padding:7px 18px;text-align:center}.tb th{background:var(--card)}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}.tb{border-collapse:collapse;margin:8px auto;font-size:19px}.tb th,.tb td{border:1.5px solid var(--line);padding:7px 18px;text-align:center}.tb th{background:var(--card)}
 .set{font-size:clamp(20px,3vw,26px);font-weight:800;text-align:center;padding:50px 10px}#rep svg,#lmap svg{display:block;width:100%;height:auto}</style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
   <div class="hd">
-    <div><span class="teks">8.5G · A.12A</span><h1>Function Finder</h1><div class="sub">A function gives every input exactly one output. Hunt for the rule-breakers in ordered pairs, tables, mappings and graphs.</div></div>
+    <div><div class="kinds"><span class="teks kr">Readiness · 8.5G</span> <span class="teks ks">Supporting · A.12A</span></div><h1>Function Finder</h1><div class="sub">A function gives every input exactly one output. Hunt for the rule-breakers in ordered pairs, tables, mappings and graphs.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Function Finder Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
@@ -152,7 +152,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
   <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
   <div class="shelf" id="shelf"></div>
   <div id="map"></div>
-  <details class="tn"><summary>For teachers</summary><ul><li>Readiness standard 8.5G: identify functions using sets of ordered pairs, tables, mappings and graphs.</li><li>Sector 1 uses ordered pairs (including repeated outputs, which are allowed), Sector 2 tables (including finding the input that breaks the rule), Sector 3 mapping diagrams, and Sector 4 graphs with a draggable vertical line that counts how many times it hits the graph.</li><li>Feedback targets the most common misconception: thinking a repeated output breaks a function.</li><li>Arcade gives fast function-or-not calls across representations. Forge has students tap grid points to build relations that meet an order. Lab draws a mapping diagram of any relation the student builds and flags inputs with two outputs.</li>
+  <details class="tn"><summary>For teachers</summary><ul><li><b>STAAR designation: 8.5G is a readiness standard; A.12A is a supporting standard.</b></li><li>Readiness standard 8.5G: identify functions using sets of ordered pairs, tables, mappings and graphs.</li><li>Sector 1 uses ordered pairs (including repeated outputs, which are allowed), Sector 2 tables (including finding the input that breaks the rule), Sector 3 mapping diagrams, and Sector 4 graphs with a draggable vertical line that counts how many times it hits the graph.</li><li>Feedback targets the most common misconception: thinking a repeated output breaks a function.</li><li>Arcade gives fast function-or-not calls across representations. Forge has students tap grid points to build relations that meet an order. Lab draws a mapping diagram of any relation the student builds and flags inputs with two outputs.</li>
     <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
     <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
   </ul><button class="lnk" id="rs">Reset my progress</button></details>

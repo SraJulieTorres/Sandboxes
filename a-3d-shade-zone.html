@@ -132,13 +132,13 @@ main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 4
 .cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
 .rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
 canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
-</style>
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}</style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
   <div class="hd">
-    <div><span class="teks">A.3D · A.2H</span><h1>Shade Zone</h1><div class="sub">An inequality is a whole zone of answers. Draw the border, decide if it counts, and shade every point that makes it true.</div></div>
+    <div><div class="kinds"><span class="teks kr">Readiness · A.3D</span> <span class="teks ks">Supporting · A.2H</span></div><h1>Shade Zone</h1><div class="sub">An inequality is a whole zone of answers. Draw the border, decide if it counts, and shade every point that makes it true.</div></div>
     <div class="stats"><div class="st"><small>Rank</small><b id="rank">Shade Zone Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
   </div>
   <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
@@ -151,7 +151,7 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
   <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
   <div class="shelf" id="shelf"></div>
   <div id="map"></div>
-  <details class="tn"><summary>For teachers</summary><ul><li>Readiness standard A.3D: graph the solution set of linear inequalities in two variables on the coordinate plane. Also supports A.2H (writing inequalities).</li><li>Sector 1 reads inequalities from graphs and tests a point on a dashed boundary. Sector 2 graphs inequalities in slope-intercept form, including a fractional slope. Sector 3 graphs horizontal, vertical and standard-form inequalities. Sector 4 writes, tests and graphs a ticket-budget inequality.</li><li>Students build the boundary by dragging two points, then choose solid or dashed and the side to shade. Feedback names exactly what is off: the boundary line, the line style, or the side.</li><li>Arcade mixes matching a graph to its inequality with testing points. Forge asks students to build any inequality that includes the green points and excludes the red ones, sometimes with a point on the boundary. Lab has a draggable test point that shows the substitution.</li>
+  <details class="tn"><summary>For teachers</summary><ul><li><b>STAAR designation: A.3D is a readiness standard; A.2H is a supporting standard.</b></li><li>Readiness standard A.3D: graph the solution set of linear inequalities in two variables on the coordinate plane. Also supports A.2H (writing inequalities).</li><li>Sector 1 reads inequalities from graphs and tests a point on a dashed boundary. Sector 2 graphs inequalities in slope-intercept form, including a fractional slope. Sector 3 graphs horizontal, vertical and standard-form inequalities. Sector 4 writes, tests and graphs a ticket-budget inequality.</li><li>Students build the boundary by dragging two points, then choose solid or dashed and the side to shade. Feedback names exactly what is off: the boundary line, the line style, or the side.</li><li>Arcade mixes matching a graph to its inequality with testing points. Forge asks students to build any inequality that includes the green points and excludes the red ones, sometimes with a point on the boundary. Lab has a draggable test point that shows the substitution.</li>
     <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
     <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
   </ul><button class="lnk" id="rs">Reset my progress</button></details>
