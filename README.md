@@ -85,6 +85,11 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.12A - Plot Builder: Graphing Numeric Data** | 6.12A | [Play](https://srajulietorres.github.io/Sandboxes/6-12a-plot-builder.html) |
 | **6.14A - Bank On It: Accounts, Cards and Check Registers** | 6.14A | [Play](https://srajulietorres.github.io/Sandboxes/6-14a-bank-on-it.html) |
 | **6.14E - Credit and Careers: Credit Reports, College and Lifetime Income** | 6.14E | [Play](https://srajulietorres.github.io/Sandboxes/6-14e-credit-and-careers.html) |
+| **7.4B - Rate Lab: Unit Rates and the Constant of Proportionality** | 7.4B | [Play](https://srajulietorres.github.io/Sandboxes/7-4b-rate-lab.html) |
+| **7.4E - Border Swap: Converting Between Measurement Systems** | 7.4E | [Play](https://srajulietorres.github.io/Sandboxes/7-4e-border-swap.html) |
+| **7.9D - Net Works: Lateral and Total Surface Area** | 7.9D | [Play](https://srajulietorres.github.io/Sandboxes/7-9d-net-works.html) |
+| **7.13B - Budget Builder: Budgets, Net Worth and Family Needs** | 7.13B | [Play](https://srajulietorres.github.io/Sandboxes/7-13b-budget-builder.html) |
+| **7.13F - Deal Detective: Sales, Rebates and Coupons** | 7.13F | [Play](https://srajulietorres.github.io/Sandboxes/7-13f-deal-detective.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
