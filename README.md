@@ -82,6 +82,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.7B - Equation or Expression: Telling Them Apart** | 6.7B | [Play](https://srajulietorres.github.io/Sandboxes/6-7b-equation-or-expression.html) |
 | **6.8A - Triangle Rules: Angles and Side Lengths** | 6.8A | [Play](https://srajulietorres.github.io/Sandboxes/6-8a-triangle-rules.html) |
 | **6.9B - Number Line Stories: Graphing and Matching One-Step Equations and Inequalities** | 6.9B | [Play](https://srajulietorres.github.io/Sandboxes/6-9b-number-line-stories.html) |
+| **6.12A - Plot Builder: Graphing Numeric Data** | 6.12A | [Play](https://srajulietorres.github.io/Sandboxes/6-12a-plot-builder.html) |
+| **6.14A - Bank On It: Accounts, Cards and Check Registers** | 6.14A | [Play](https://srajulietorres.github.io/Sandboxes/6-14a-bank-on-it.html) |
+| **6.14E - Credit and Careers: Credit Reports, College and Lifetime Income** | 6.14E | [Play](https://srajulietorres.github.io/Sandboxes/6-14e-credit-and-careers.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
