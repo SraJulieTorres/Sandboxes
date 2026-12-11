@@ -74,6 +74,11 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **2A.6A - Cubic Shift: Transforming Cubic and Cube Root Functions** | 2A.6A | [Play](https://srajulietorres.github.io/Sandboxes/2a-6a-cubic-shift.html) |
 | **2A.6L - Seesaw: Inverse Variation** | 2A.6L | [Play](https://srajulietorres.github.io/Sandboxes/2a-6l-seesaw.html) |
 | **2A.7I - Interval Code: Domain and Range Notation** | 2A.7I | [Play](https://srajulietorres.github.io/Sandboxes/2a-7i-interval-code.html) |
+| **6.2A - Number Family: Classifying Number Sets** | 6.2A | [Play](https://srajulietorres.github.io/Sandboxes/6-2a-number-family.html) |
+| **6.2B - Mirror Line: Opposites and Absolute Value** | 6.2B | [Play](https://srajulietorres.github.io/Sandboxes/6-2b-mirror-line.html) |
+| **6.2E - Fair Share: Fractions as Division** | 6.2E | [Play](https://srajulietorres.github.io/Sandboxes/6-2e-fair-share.html) |
+| **6.4A - Rule Race: Additive and Multiplicative Relationships** | 6.4A | [Play](https://srajulietorres.github.io/Sandboxes/6-4a-rule-race.html) |
+| **6.4C - Ratio Lens: Ratios as Multiplicative Comparisons** | 6.4C | [Play](https://srajulietorres.github.io/Sandboxes/6-4c-ratio-lens.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
