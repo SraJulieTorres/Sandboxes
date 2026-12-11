@@ -108,6 +108,8 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.12A - Money Moves: Credit, Investing and College Savings** | 8.12A | [Play](https://srajulietorres.github.io/Sandboxes/8-12a-money-moves.html) |
 | **A.2B - Line Writer: Slopes and Equations of Lines** | A.2B | [Play](https://srajulietorres.github.io/Sandboxes/a-2b-line-writer.html) |
 | **A.2E - Parallel Park: Parallel and Perpendicular Lines** | A.2E | [Play](https://srajulietorres.github.io/Sandboxes/a-2e-parallel-park.html) |
+| **A.3E - Line Shift: Transforming f(x) = x** | A.3E | [Play](https://srajulietorres.github.io/Sandboxes/a-3e-line-shift.html) |
+| **A.3H - Double Shade: Systems of Linear Inequalities** | A.3H | [Play](https://srajulietorres.github.io/Sandboxes/a-3h-double-shade.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
