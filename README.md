@@ -100,6 +100,8 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.5A - Prop or Not: Proportional and Non-Proportional Relationships** | 8.5A | [Play](https://srajulietorres.github.io/Sandboxes/8-5a-prop-or-not.html) |
 | **8.5E - Direct Line: Direct Variation** | 8.5E | [Play](https://srajulietorres.github.io/Sandboxes/8-5e-direct-line.html) |
 | **8.5C - Scatter Scout: Linear, Non-Linear or No Association** | 8.5C | [Play](https://srajulietorres.github.io/Sandboxes/8-5c-scatter-scout.html) |
+| **8.8A - Both Sides Stories: Variables on Both Sides** | 8.8A | [Play](https://srajulietorres.github.io/Sandboxes/8-8a-both-sides-stories.html) |
+| **8.8D - Transversal Truths: Angle Facts and Arguments** | 8.8D | [Play](https://srajulietorres.github.io/Sandboxes/8-8d-transversal-truths.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
