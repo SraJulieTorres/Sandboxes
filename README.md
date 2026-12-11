@@ -110,6 +110,7 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.2E - Parallel Park: Parallel and Perpendicular Lines** | A.2E | [Play](https://srajulietorres.github.io/Sandboxes/a-2e-parallel-park.html) |
 | **A.3E - Line Shift: Transforming f(x) = x** | A.3E | [Play](https://srajulietorres.github.io/Sandboxes/a-3e-line-shift.html) |
 | **A.3H - Double Shade: Systems of Linear Inequalities** | A.3H | [Play](https://srajulietorres.github.io/Sandboxes/a-3h-double-shade.html) |
+| **A.4A - Fit Lab: Correlation, Causation and Lines of Fit** | A.4A | [Play](https://srajulietorres.github.io/Sandboxes/a-4a-fit-lab.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
