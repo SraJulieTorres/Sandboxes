@@ -97,6 +97,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.2C - Sci Note: Scientific Notation** | 8.2C | [Play](https://srajulietorres.github.io/Sandboxes/8-2c-sci-note.html) |
 | **8.3B - Dilation Duel: Comparing a Shape and Its Dilation** | 8.3B | [Play](https://srajulietorres.github.io/Sandboxes/8-3b-dilation-duel.html) |
 | **8.4A - Slope Triangles: Why Slope Is Constant** | 8.4A | [Play](https://srajulietorres.github.io/Sandboxes/8-4a-slope-triangles.html) |
+| **8.5A - Prop or Not: Proportional and Non-Proportional Relationships** | 8.5A | [Play](https://srajulietorres.github.io/Sandboxes/8-5a-prop-or-not.html) |
+| **8.5E - Direct Line: Direct Variation** | 8.5E | [Play](https://srajulietorres.github.io/Sandboxes/8-5e-direct-line.html) |
+| **8.5C - Scatter Scout: Linear, Non-Linear or No Association** | 8.5C | [Play](https://srajulietorres.github.io/Sandboxes/8-5c-scatter-scout.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
