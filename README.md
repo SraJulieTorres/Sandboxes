@@ -90,6 +90,10 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **7.9D - Net Works: Lateral and Total Surface Area** | 7.9D | [Play](https://srajulietorres.github.io/Sandboxes/7-9d-net-works.html) |
 | **7.13B - Budget Builder: Budgets, Net Worth and Family Needs** | 7.13B | [Play](https://srajulietorres.github.io/Sandboxes/7-13b-budget-builder.html) |
 | **7.13F - Deal Detective: Sales, Rebates and Coupons** | 7.13F | [Play](https://srajulietorres.github.io/Sandboxes/7-13f-deal-detective.html) |
+| **7.6C - Prediction Pro: Predicting with Simple and Compound Events** | 7.6C | [Play](https://srajulietorres.github.io/Sandboxes/7-6c-prediction-pro.html) |
+| **7.10B - Two-Step Stories: Graphing and Matching Two-Step Equations and Inequalities** | 7.10B | [Play](https://srajulietorres.github.io/Sandboxes/7-10b-two-step-stories.html) |
+| **7.11C - Angle Algebra: Equations from Angle Relationships** | 7.11C | [Play](https://srajulietorres.github.io/Sandboxes/7-11c-angle-algebra.html) |
+| **7.12C - Sample Showdown: Comparing Two Populations** | 7.12C | [Play](https://srajulietorres.github.io/Sandboxes/7-12c-sample-showdown.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
