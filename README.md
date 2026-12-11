@@ -117,6 +117,7 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.9B - Growth Factors: Meaning of a and b in f(x) = abˣ** | A.9B | [Play](https://srajulietorres.github.io/Sandboxes/a-9b-growth-factors.html) |
 | **A.8B - Curve Fit: Quadratic and Exponential Models** | A.8B | [Play](https://srajulietorres.github.io/Sandboxes/a-8b-curve-fit.html) |
 | **A.10A - Poly Pack: Adding, Subtracting and Multiplying Polynomials** | A.10A | [Play](https://srajulietorres.github.io/Sandboxes/a-10a-poly-pack.html) |
+| **A.10C - Divide Down: Dividing Polynomials** | A.10C | [Play](https://srajulietorres.github.io/Sandboxes/a-10c-divide-down.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
