@@ -102,6 +102,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **8.5C - Scatter Scout: Linear, Non-Linear or No Association** | 8.5C | [Play](https://srajulietorres.github.io/Sandboxes/8-5c-scatter-scout.html) |
 | **8.8A - Both Sides Stories: Variables on Both Sides** | 8.8A | [Play](https://srajulietorres.github.io/Sandboxes/8-8a-both-sides-stories.html) |
 | **8.8D - Transversal Truths: Angle Facts and Arguments** | 8.8D | [Play](https://srajulietorres.github.io/Sandboxes/8-8d-transversal-truths.html) |
+| **8.9A - Cross Point: Where Two Lines Meet** | 8.9A | [Play](https://srajulietorres.github.io/Sandboxes/8-9a-cross-point.html) |
+| **8.10B - Keep or Change: Transformations and Congruence** | 8.10B | [Play](https://srajulietorres.github.io/Sandboxes/8-10b-keep-or-change.html) |
+| **8.11B - MAD Spread: Mean Absolute Deviation** | 8.11B | [Play](https://srajulietorres.github.io/Sandboxes/8-11b-mad-spread.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
