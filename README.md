@@ -120,6 +120,7 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.10C - Divide Down: Dividing Polynomials** | A.10C | [Play](https://srajulietorres.github.io/Sandboxes/a-10c-divide-down.html) |
 | **A.10F - Square Off: Difference of Two Squares** | A.10F | [Play](https://srajulietorres.github.io/Sandboxes/a-10f-square-off.html) |
 | **A.11A - Root Simplify: Simplifying Square Root Expressions** | A.11A | [Play](https://srajulietorres.github.io/Sandboxes/a-11a-root-simplify.html) |
+| **A.12B - Function Machine: Evaluating Function Notation** | A.12B | [Play](https://srajulietorres.github.io/Sandboxes/a-12b-function-machine.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
