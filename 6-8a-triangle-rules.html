@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.8A - Triangle Rules: Angles and Side Lengths</title>
+<meta name="claude:search" content="6.8A - Triangle Rules is a Grade 6 game about the sum of the angles of a triangle, the relationships between the lengths of sides and measures of angles, and determining when three lengths form a triangle. It has a 12-level campaign with stars and boss levels, a 90-second arcade, a Forge where students choose a third side to build a triangle, and a Lab that tests any three side lengths.">
+<meta name="description" content="6.8A - Triangle Rules is a Grade 6 game about the sum of the angles of a triangle, the relationships between the lengths of sides and measures of angles, and determining when three lengths form a triangle. It has a 12-level campaign with stars and boss levels, a 90-second arcade, a Forge where students choose a third side to build a triangle, and a Lab that tests any three side lengths.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#12131a;--mut:#575c70;--line:#dcdfe9;--grid:#eceef4;--axis:#878ca0;--brand:#5f3dc4;--l1:#e8336a;--l2:#6a3fd6;--pin:#f5a300;--card:#f2f7fa;--ok:#0b8a5a;--bad:#cf2f26;--gold:#f5b400}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1116;--ink:#eef0f7;--mut:#a5aabf;--line:#2b303f;--grid:#1a1e29;--axis:#5f6579;--brand:#b197fc;--l1:#ff6f93;--l2:#a98bff;--pin:#ffc24a;--card:#151b24;--ok:#3fd69b;--bad:#ff8077}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.top{background:var(--brand);color:#fff;padding:clamp(20px,3vw,32px) max(5vw,16px) 0}
+.in{max-width:1240px;margin:0 auto}
+.hd{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between}
+.top h1{font-size:clamp(34px,6vw,52px);font-weight:800;letter-spacing:-.02em}
+.top h1 .x{display:inline-block;transform:rotate(45deg);font-size:.8em;margin:0 4px}
+.teks{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700;margin-bottom:6px}
+.sub{opacity:.92;margin-top:8px;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.st{background:rgba(0,0,0,.2);border-radius:12px;padding:8px 14px;line-height:1.2}
+.st small{display:block;opacity:.8;font-size:13px}.st b{font-size:20px;white-space:nowrap}
+.snd{background:rgba(255,255,255,.16);border:0;color:#fff;border-radius:12px;padding:0 14px;min-height:48px}
+.tabs{display:flex;gap:6px;margin-top:20px;overflow-x:auto}
+.tab{flex:none;border:0;background:rgba(255,255,255,.16);color:#fff;padding:12px 20px;border-radius:12px 12px 0 0;min-height:48px;font-weight:500}
+.tab[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:700}
+main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,32px) max(5vw,16px) 48px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:24px}
+.how div{background:var(--card);border-radius:14px;padding:12px 14px;font-size:15px}
+.how b{display:block;font-size:16px}
+@media(max-width:760px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sec{margin-bottom:22px}.sec h2{font-size:22px}.sec p{margin:2px 0 10px;color:var(--mut)}
+.lvls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:620px){.lvls{grid-template-columns:minmax(0,1fr)}}
+.lv{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:12px 14px;min-height:92px;display:grid;align-content:space-between}
+.lv:hover:not(:disabled){border-color:var(--brand)}
+.lv .n{font-size:13px;color:var(--mut)}.lv .t{font-weight:700;font-size:17px}
+.lv .s{color:var(--gold);font-size:18px;letter-spacing:2px}.lv .s i{color:var(--line);font-style:normal}
+.lv:disabled{opacity:.5;cursor:default;background:var(--card)}
+.tn{border-top:1px solid var(--line);margin-top:28px;padding-top:12px;color:var(--mut);font-size:15px;max-width:84ch}
+.tn summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
+.lnk{background:none;border:0;color:var(--brand);text-decoration:underline;padding:8px 0;min-height:44px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:16px}
+.bk{border:1.5px solid var(--line);background:var(--bg);border-radius:12px;min-height:44px;padding:0 14px}
+.bar h2{font-size:clamp(22px,3vw,30px)}.bar .tag{color:var(--mut);font-size:15px}
+.arcbar{display:none;gap:8px;margin-left:auto}.arcbar.on{display:flex}.arcbar .st{background:var(--card);color:var(--ink)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start}
+@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
+.board{border:1.5px solid var(--line);border-radius:18px;padding:6px;background:var(--bg);max-width:540px;width:100%}
+.board svg{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+.board svg [data-h]{cursor:grab}
+.cover{display:grid;place-items:center;aspect-ratio:1;background:var(--card);border-radius:14px;color:var(--mut);text-align:center;padding:20px}
+.side{display:grid;gap:12px}
+.tip{background:var(--card);border-radius:14px;padding:12px 16px}
+.tip.ctx{border-left:5px solid var(--brand);font-size:17px}
+.sys{border:2px solid var(--line);border-radius:16px;padding:12px 16px;font-size:20px;font-weight:700;display:grid;gap:4px}
+.sys .e1{color:var(--l1)}.sys .e2{color:var(--l2)}
+.sys small{font-size:14px;color:var(--mut);font-weight:400}
+.cards{display:grid;gap:8px}
+.cards button{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;min-height:48px;font-size:17px}
+.cards button[aria-pressed=true]{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 10%,var(--bg))}
+.kind{display:flex;flex-wrap:wrap;gap:8px}
+.kind button{flex:1 1 150px;border:2px solid var(--line);background:var(--bg);border-radius:12px;min-height:48px;padding:0 12px}
+.kind button[aria-pressed=true]{border-color:var(--brand);background:var(--brand);color:#fff;font-weight:700}
+.ans{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:20px;font-weight:700}
+.ans input{width:5.2em;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);text-align:center;font-size:20px;font-weight:700}
+.ans label{font-size:15px;font-weight:500;color:var(--mut)}
+.pad{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border-radius:14px;padding:10px 12px}
+.pad label{font-weight:700}
+.pad select{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:0 8px}
+.pad button{min-height:44px;min-width:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:18px;font-weight:700}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 18px;font-weight:500}
+.btn.go{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:0 26px}
+.btn:disabled{opacity:.45;cursor:default}
+.fb{border-radius:14px;padding:12px 16px;display:none}
+.fb.show{display:block}
+.fb.ok{background:color-mix(in srgb,var(--ok) 14%,var(--bg));border-left:5px solid var(--ok)}
+.fb.no{background:color-mix(in srgb,var(--bad) 12%,var(--bg));border-left:5px solid var(--bad)}
+.fb.hint{background:var(--card);border-left:5px solid var(--pin)}
+.fb ul{margin:6px 0 0;padding-left:20px}
+.chk{font-size:15px;color:var(--mut)}.chk b{color:var(--ink)}
+.spec{background:var(--card);border-radius:14px;padding:14px 16px;font-size:18px}
+.spec b{color:var(--brand)}
+.ov{position:fixed;inset:0;background:rgba(10,10,25,.55);display:grid;place-items:center;padding:16px;z-index:9}
+.ovc{background:var(--bg);border-radius:22px;padding:26px;max-width:460px;width:100%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.ovc h2{font-size:32px;margin-bottom:6px}
+.big{font-size:46px;letter-spacing:6px;color:var(--gold)}.big i{color:var(--line);font-style:normal}
+.ovc p{color:var(--mut);margin:8px 0}
+.ovc .sum{background:var(--card);border-radius:12px;padding:10px;text-align:left;font-size:15px;color:var(--ink)}
+.ovc .acts{justify-content:center;margin-top:16px}
+:root{--sub:var(--mut);--warn:#f59f00}
+
+.fr{display:inline-flex;flex-direction:column;align-items:center;gap:4px}.fr input{width:4.2em;min-height:42px}.fr .ln{width:100%;height:3px;border-radius:2px;background:var(--ink)}
+.ff{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.ff>input,.ff .fr input{width:3.6em;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--bg);text-align:center;font-size:19px;font-weight:700}.ff .ffb{min-height:36px;min-width:40px;border-radius:9px;border:1.5px solid var(--line);background:var(--bg);font-size:13px;font-weight:700;padding:0 6px}
+.unit{font-size:18px;color:var(--mut);font-weight:500}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.step{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:12px;padding:6px 10px}
+.step label{font-weight:700;font-size:15px}
+.step button{min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:20px;font-weight:700}
+.step span{min-width:2.4em;text-align:center;font-weight:800;font-size:18px}
+.step select{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:18px;padding:0 8px}
+.step input[type=range]{width:160px}
+.read{background:var(--card);border-radius:14px;padding:10px 14px;margin-top:10px;font-size:16px}
+.q{font-size:19px}
+.cards button{font-size:19px}
+.xpb{margin-top:8px;max-width:340px}.xpb .tr{height:10px;border-radius:99px;background:rgba(0,0,0,.25);overflow:hidden}.xpb .fl{height:100%;background:var(--gold);border-radius:99px;transition:width .6s}
+.xpb small{display:block;font-size:13px;opacity:.9;margin-top:3px}
+.shelf{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bdg{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:14px;padding:6px 12px 6px 8px;font-size:14px;line-height:1.2;max-width:220px}
+.bdg i{font-style:normal;font-size:24px}.bdg b{display:block;font-size:14px}.bdg span{color:var(--mut);font-size:12px}
+.bdg.off{opacity:.45;filter:grayscale(1)}.bdg.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--bg))}
+.shelfh{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}.shelfh h2{font-size:22px}.shelfh span{color:var(--mut)}
+.sec h2 .prog{font-size:15px;font-weight:500;color:var(--mut);margin-left:8px}
+.lv.boss{border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}.lv .n .bt{color:var(--gold);font-weight:700}
+.toasts{position:fixed;right:16px;bottom:16px;display:grid;gap:8px;z-index:20;pointer-events:none}
+.toast{background:var(--ink);color:var(--bg);border-radius:16px;padding:10px 16px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:tin .4s ease-out}
+.toast i{font-style:normal;font-size:28px}.toast small{display:block;opacity:.8}
+@keyframes tin{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.shake{animation:shk .4s}@keyframes shk{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.pop{position:fixed;font-weight:800;font-size:28px;color:var(--gold);pointer-events:none;z-index:15;text-shadow:0 2px 0 rgba(0,0,0,.3);animation:pup 1s ease-out forwards}
+@keyframes pup{to{transform:translateY(-60px);opacity:0}}
+.arcbar .st.hot b{color:var(--bad)}.arcbar .st.hurry{animation:pls .5s infinite alternate}@keyframes pls{to{background:color-mix(in srgb,var(--bad) 30%,var(--card))}}
+.cd{font-size:120px;font-weight:800;color:#fff;animation:cdz .9s ease-out}@keyframes cdz{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}
+.rankup{background:var(--gold);color:#12131a;border-radius:12px;padding:8px 12px;font-weight:700;margin:8px 0}
+canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.teks.kr{background:#fff;color:#12131a}.teks.ks{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.75)}.board svg{display:block;width:100%;height:auto}.tb{border-collapse:collapse;margin:6px auto;font-size:15px}.tb td{border:1.5px solid var(--line);padding:6px 12px}</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="index.html" style="display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-weight:500;margin-bottom:10px;padding:6px 0;min-height:32px">← All games</a>
+  <div class="hd">
+    <div><div class="kinds"><span class="teks ks">Supporting · 6.8A</span></div><h1>Triangle Rules</h1><div class="sub">Three rules run every triangle: 180°, biggest angle across from the longest side, and two sides longer than the third.</div></div>
+    <div class="stats"><div class="st"><small>Rank</small><b id="rank">Triangle Rules Rookie</b></div><div class="st"><small>Stars</small><b id="stars">0 / 36</b></div><div class="st"><small>XP</small><b id="xp">0</b></div><button class="snd" id="snd" aria-pressed="true">Sound on</button></div>
+  </div>
+  <div class="xpb" aria-live="polite"><div class="tr"><div class="fl" id="xpfill" style="width:0"></div></div><small id="xpnext"></small></div>
+  <nav class="tabs" role="tablist"><button class="tab" role="tab" data-v="map" aria-selected="true">Campaign</button><button class="tab" role="tab" data-v="arc" aria-selected="false">Arcade</button><button class="tab" role="tab" data-v="forge" aria-selected="false">Forge</button><button class="tab" role="tab" data-v="lab" aria-selected="false">Lab</button></nav>
+</div></header>
+
+<main>
+<section id="vMap">
+  <div class="how"><div><b>180°</b>The three angles always add to 180°.</div><div><b>Across from</b>Largest angle faces the longest side.</div><div><b>Close it</b>Two sides must add to more than the third.</div><div><b>Stars</b>Clear the level, no wrong answers, no hints.</div></div>
+  <div class="shelfh"><h2>Badges</h2><span id="bcount"></span></div>
+  <div class="shelf" id="shelf"></div>
+  <div id="map"></div>
+  <details class="tn"><summary>For teachers</summary><ul><li><b>STAAR designation: 6.8A is a supporting standard.</b></li><li>Supporting standard 6.8A: extend previous knowledge of triangles and their properties to include the sum of angles of a triangle, the relationship between the lengths of sides and measures of angles in a triangle, and determining when three lengths form a triangle.</li><li>Sector 1 finds a missing angle in general, right and isosceles triangles. Sector 2 decides whether three lengths close and finds the range for a third side. Sector 3 finds the largest angle and shortest side and the angles of an equilateral triangle. Sector 4 finds equal acute angles and checks which angle set forms a triangle.</li><li>Triangles are drawn to scale from their angles or sides, and side lengths that cannot close are drawn as sticks that do not meet. Feedback catches stopping at the sum of two angles, forgetting the right angle and comparing the wrong pair of sides.</li><li>Arcade gives fast missing-angle problems. Forge has students choose a third side that closes and is the longest, shortest or middle side. Lab tests any three side lengths and shows the angles.</li>
+    <li>Four ways to practice: <b>Campaign</b> (12 levels in 4 sectors, up to 3 stars each), <b>Arcade</b> (90 seconds of timed practice), <b>Forge</b> (build something that meets an order; many answers work) and <b>Lab</b> (free exploration).</li>
+    <li>Rewards: badges for milestones, a +100 XP bonus for clearing every level in a sector, the last level of each sector is a boss level worth double XP, and celebrations on rank-ups. Stars: 1 for clearing a level, 1 for no wrong answers, 1 for no hints. Levels unlock in order. Add <b>#unlock</b> to the end of the link to open every level for a demo. Progress is saved only in each student's own browser.</li>
+  </ul><button class="lnk" id="rs">Reset my progress</button></details>
+</section>
+
+<section id="vPlay" hidden>
+  <div class="bar"><button class="bk" id="back">← Map</button><div><div class="tag" id="ptag"></div><h2 id="pname"></h2></div>
+    <div class="arcbar" id="arcbar"><div class="st"><small>Time</small><b id="atime">90</b></div><div class="st"><small>Score</small><b id="ascore">0</b></div><div class="st"><small>Streak</small><b id="astreak">×1</b></div></div></div>
+  <div class="duo">
+    <div><div class="board" style="padding:10px"><svg id="pb" viewBox="0 0 440 250" role="img" aria-label="Triangle"></svg></div>
+<div class="read" id="prd" aria-live="polite"></div></div>
+    <div class="side">
+      <div class="tip ctx" id="ptip"></div>
+      <div class="cards" id="pcards" hidden role="group" aria-label="Choose an answer"></div>
+      <div class="ans" id="pans"><input id="av" inputmode="decimal" autocomplete="off" aria-label="Your answer"><span class="fr" id="afr" hidden><input id="avn" inputmode="numeric" autocomplete="off" aria-label="Numerator (top)"><span class="ln"></span><input id="avd" inputmode="numeric" autocomplete="off" aria-label="Denominator (bottom)"></span><span class="unit" id="aunit"></span><button class="btn" id="afb" type="button" hidden>Type a fraction</button></div>
+      <div class="acts"><button class="btn go" id="lock">Check</button><button class="btn" id="hint">Hint</button></div>
+      <div class="fb" id="pfb" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="vForge" hidden>
+  <div class="bar"><div><div class="tag">Forge · built: <b id="fcount">0</b></div><h2>Choose the third side</h2></div></div>
+  <div class="duo">
+  <div><div class="board" style="padding:10px"><svg id="fb" viewBox="0 0 440 250" role="img" aria-label="Forge triangle"></svg></div>
+  <div class="ctrl" id="fctl"></div></div>
+  <div class="side">
+    <div class="spec" id="fspec"></div>
+    <div class="acts"><button class="btn go" id="fsub">Build</button><button class="btn" id="fnew">New order</button></div>
+    <div class="fb" id="ffb" aria-live="polite"></div>
+  </div>
+</div>
+</section>
+
+<section id="vLab" hidden>
+  <div class="bar"><div><div class="tag">Lab · free exploration</div><h2>Side lab</h2></div></div>
+  <div class="duo">
+  <div><div class="board" style="padding:10px"><svg id="lb" viewBox="0 0 440 250" role="img" aria-label="Lab triangle"></svg></div>
+  <div class="ctrl" id="lctl"></div></div>
+  <div class="side">
+    <table class="tb" id="ltab"></table>
+    <div class="tip">Three rules: the angles always add to <b>180°</b>; the <b>longest side</b> is across from the <b>largest angle</b> (and shortest across from smallest); and any two sides must add to <b>more than</b> the third, or the sides cannot close.</div>
+  </div>
+</div>
+</section>
+</main>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="ov" id="ov" hidden><div class="ovc" id="ovc" role="dialog" aria-modal="true"></div></div>
+<script>
+{
+const KEY='trianglerules-v1',RANKS=[[0,'Triangle Rules Rookie'],[6,'Triangle Rules Apprentice'],[14,'Triangle Rules Pro'],[24,'Triangle Rules Expert'],[32,'Triangle Rules Master'],[36,'Triangle Rules Legend']],WIN='Triangle!',ARC_RULES='Find the third angle.',ARC_NAME='Angle';
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[R(0,a.length-1)];
+const near=(a,b,t=1e-6)=>Math.abs(a-b)<=t,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const fmt=(n,d=3)=>{n=+(+n).toFixed(d);return (n<0?'−':'')+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:d})};
+const num=v=>{v=(v||'').trim().replace(/[−–]/g,'-').replace(/,/g,'').replace(/\s*(°|degrees?|feet|ft|inches|in\.?|meters|m|units?)$/i,'');if(/^-?(\d+\.?\d*|\.\d+)$/.test(v))return+v;const m=v.match(/^(-?\d+)\s*\/\s*(-?\d+)$/);return m&&+m[2]!==0?+m[1]/+m[2]:NaN};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1};
+function frac(v){v=+v;if(!isFinite(v))return String(v);if(Math.abs(v-Math.round(v))<1e-9)return fmt(Math.round(v));for(let d=2;d<=60;d++){const n=v*d;if(Math.abs(n-Math.round(n))<1e-7)return(v<0?'−':'')+Math.abs(Math.round(n))+'/'+d}return fmt(v,3)}
+function fracField(id,label){return`<span class="ff" id="${id}"><input class="ffw" inputmode="decimal" autocomplete="off" aria-label="${label}"><span class="fr" hidden><input class="ffn" inputmode="numeric" autocomplete="off" aria-label="${label} numerator"><span class="ln"></span><input class="ffd" inputmode="numeric" autocomplete="off" aria-label="${label} denominator"></span><button type="button" class="ffb" title="Switch between a fraction and a decimal" aria-label="Enter as a fraction">a/b</button></span>`}
+function ffVal(id){const r=document.getElementById(id);if(!r.querySelector('.fr').hidden){const n=num(r.querySelector('.ffn').value),d=num(r.querySelector('.ffd').value);return d===0?NaN:n/d}return num(r.querySelector('.ffw').value)}
+function ffClear(id){const r=document.getElementById(id);r.querySelectorAll('input').forEach(i=>i.value='');r.querySelector('.fr').hidden=true;r.querySelector('.ffw').hidden=false;r.querySelector('.ffb').textContent='a/b'}
+document.addEventListener('click',e=>{const b=e.target.closest('.ffb');if(!b)return;const r=b.parentNode,fr=r.querySelector('.fr'),on=fr.hidden;fr.hidden=!on;r.querySelector('.ffw').hidden=on;b.textContent=on?'0.5':'a/b';b.setAttribute('aria-label',on?'Enter as a decimal':'Enter as a fraction');if(on)r.querySelector('.ffn').focus()});
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+
+
+const SECT=[['Sector 1 · 180°','Add the known angles, subtract from 180.'],['Sector 2 · Will it close?','Two shorter sides must add to more than the longest.'],['Sector 3 · Across from','Biggest angle faces the longest side.'],['Sector 4 · Rule master','Use all three rules.']];
+const Tt=(x,y,t,c,a,sz)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||14}" font-weight="800" style="fill:var(${c||'--ink'});paint-order:stroke;stroke:var(--bg);stroke-width:3px">${t}</text>`;
+const rad=d=>d*Math.PI/180;
+/* triangle from angles A, B at the base corners; labels optional */
+function triAng(A,B,o){o=o||{};const C=180-A-B;let L=260,ax,bx,base=212,cx,cy;for(let k=0;k<20;k++){const AC=L*Math.sin(rad(B))/Math.sin(rad(C));ax=220-L/2;bx=220+L/2;cx=ax+AC*Math.cos(rad(A));cy=base-AC*Math.sin(rad(A));if(cy>=28&&cx>20&&cx<420)break;L*=.85}
+  return poly([[ax,base],[bx,base],[cx,cy]],o.lab||[`${A}°`,`${B}°`,o.c==null?`${C}°`:o.c],o)}
+function poly(P,lab,o){o=o||{};let g=`<polygon points="${P.map(p=>p.join(',')).join(' ')}" style="fill:var(--l1);fill-opacity:.12;stroke:var(${o.done?'--ok':'--l1'})" stroke-width="3"/>`;
+  const cx=(P[0][0]+P[1][0]+P[2][0])/3,cy=(P[0][1]+P[1][1]+P[2][1])/3;P.forEach((p,i)=>{const dx=cx-p[0],dy=cy-p[1],m=Math.hypot(dx,dy)||1;g+=Tt(p[0]+dx/m*30,p[1]+dy/m*30+5,lab[i]||'',i===2&&o.done?'--ok':'--ink','middle',14);if(o.names)g+=Tt(p[0]-dx/m*14,p[1]-dy/m*14+5,o.names[i],'--sub','middle',14)});
+  if(o.sides)[[0,1],[1,2],[2,0]].forEach(([i,j],k)=>{const mx=(P[i][0]+P[j][0])/2,my=(P[i][1]+P[j][1])/2,dx=mx-cx,dy=my-cy,m=Math.hypot(dx,dy)||1;g+=Tt(mx+dx/m*16,my+dy/m*16+5,o.sides[k],'--l2','middle',14)});return g}
+/* triangle from sides a (BC), b (CA), c (AB) */
+function triSide(a,b,c,o){o=o||{};const s=Math.max(a,b,c);if(a+b<=c||a+c<=b||b+c<=a){const k=300/(a+b+c)*1.3;let g=`<line x1="60" y1="200" x2="${60+c*k}" y2="200" style="stroke:var(--l1)" stroke-width="5" stroke-linecap="round"/><line x1="60" y1="200" x2="${60+b*k*.7}" y2="${200-b*k*.7}" style="stroke:var(--l2)" stroke-width="5" stroke-linecap="round"/><line x1="${60+c*k}" y1="200" x2="${60+c*k-a*k*.7}" y2="${200-a*k*.7}" style="stroke:var(--warn)" stroke-width="5" stroke-linecap="round"/>`;return g+Tt(220,40,o.done?'These sides cannot close: no triangle':'Do the sides close?',o.done?'--bad':'--ink','middle',15)}
+  const x=(b*b+c*c-a*a)/(2*c),y=Math.sqrt(Math.max(0,b*b-x*x)),k=Math.min(300/Math.max(c,x,c-x,1),170/Math.max(y,1),300/(Math.max(c,x)-Math.min(0,x)));const ox=220-k*(Math.min(0,x)+Math.max(c,x))/2;
+  const P=[[ox,212],[ox+c*k,212],[ox+x*k,212-y*k]];const ang=v=>Math.round(Math.acos(Math.max(-1,Math.min(1,v)))*180/Math.PI);const A=ang((b*b+c*c-a*a)/(2*b*c)),B=ang((a*a+c*c-b*b)/(2*a*c));
+  return poly(P,o.ang?[A+'°',B+'°',(180-A-B)+'°']:['','',''],{done:o.done,names:['A','B','C'],sides:[c,a,b]})}
+let CUR=null;function show(f,read){CUR=f;$('#pb').innerHTML=f(false);$('#prd').innerHTML=read||'&nbsp;'}
+const reveal=()=>{if(CUR)$('#pb').innerHTML=CUR(true)};
+const ANG=(A,B)=>d=>triAng(A,B,{c:d?null:'?',done:d});
+const Q=(n,q,ans,f,hints,why,fix)=>({n,q,ans,tol:1e-6,setup:()=>show(f),onSolve:reveal,hints,why,fix});
+const C=(n,q,opts,f,hints,why,fix)=>({n,q,inp:'choice',opts,ok:0,setup:()=>show(f),onSolve:reveal,hints,why,fix});
+const LV=[
+ Q('Missing angle','A triangle has angles of 50° and 60°. What is the third angle?',70,ANG(50,60),['The angles add to 180°.','180 − 50 − 60.'],'180 − 50 − 60 = 70°.',v=>v===110?'110 is the sum of the two angles. Subtract it from 180.':'180 − (50 + 60).'),
+ Q('Right corner','A right triangle has an angle of 35°. What is the other acute angle?',55,ANG(90,35),['A right angle is 90°.','180 − 90 − 35.'],'180 − 90 − 35 = 55°.',v=>v===145?'Include the 90° right angle.':'180 − 90 − 35.'),
+ Q('Isosceles','An isosceles triangle has two 40° angles. What is the third angle?',100,ANG(40,40),['40 + 40 = 80.','180 − 80.'],'180 − 40 − 40 = 100°.',v=>v===140?'There are two 40° angles. Subtract both.':'180 − 80.'),
+ C('Will it close?','Can sides of <b>3, 4 and 8</b> make a triangle?',['No: 3 + 4 is not more than 8','Yes: any three lengths work','Yes: 8 is the longest','No: the sides must be equal'],d=>triSide(3,4,8,{done:d}),['Add the two shorter sides.','3 + 4 = 7. Is that more than 8?'],'3 + 4 = 7, which is less than 8, so the two short sides cannot reach each other.',v=>'Compare the two short sides\' sum to the longest side.'),
+ C('This one closes','Can sides of <b>5, 6 and 10</b> make a triangle?',['Yes: 5 + 6 is more than 10','No: 10 is too long','No: 5 + 6 is less than 10','Yes: but only if it is a right triangle'],d=>triSide(10,6,5,{done:d,ang:d}),['5 + 6 = 11.','11 > 10.'],'5 + 6 = 11 > 10, so the sides close into a triangle.',v=>'Compare 5 + 6 with 10.'),
+ Q('Bigger than','Two sides are 6 and 9. The third side must be <b>greater than</b> what number?',3,d=>triSide(9,6,4,{done:d}),['The third side plus 6 must be more than 9.','9 − 6.'],'The third side must be more than 9 − 6 = 3.',v=>v===15?'15 is the upper limit. What is the lower limit?':'Subtract: 9 − 6.'),
+ Q('Less than','Two sides are 6 and 9. The third side must be <b>less than</b> what number?',15,d=>triSide(14,6,9,{done:d}),['6 + 9 must be more than the third side.','6 + 9.'],'The third side must be less than 6 + 9 = 15.',v=>v===3?'3 is the lower limit. What is the upper limit?':'Add: 6 + 9.'),
+ C('Largest angle','A triangle has sides AB = 7, BC = 4 and CA = 5. Which angle is largest?',['∠C','∠A','∠B','They are equal'],d=>triSide(4,5,7,{done:d,ang:d}),['The largest angle is across from the longest side.','AB is longest. Which corner is across from AB?'],'AB = 7 is longest, and ∠C is across from AB, so ∠C is largest.',v=>'Find the corner that is not on the longest side.'),
+ C('Shortest side','A triangle has ∠A = 30°, ∠B = 70° and ∠C = 80°. Which side is shortest?',['BC','AB','CA','They are equal'],d=>triAng(30,70,{names:['A','B','C'],done:d,c:'80°'}),['The shortest side is across from the smallest angle.','∠A is smallest. Which side is across from A?'],'∠A = 30° is smallest, and BC is across from A, so BC is shortest.',v=>'Find the side that does not touch the smallest angle.'),
+ Q('Equilateral','All three angles of a triangle are equal. What is each angle?',60,ANG(60,60),['They add to 180°.','180 ÷ 3.'],'180 ÷ 3 = 60°.',v=>v===90?'Three 90° angles add to 270°.':'180 ÷ 3.'),
+ Q('Two equal angles','A right triangle has two equal acute angles. What is each one?',45,ANG(90,45),['180 − 90 = 90 left for the other two.','90 ÷ 2.'],'90 ÷ 2 = 45° each.',v=>v===90?'One angle is already 90°.':'Subtract 90, then split in half.'),
+ C('Which can be a triangle?','Which set of angles can form a triangle?',['45°, 65°, 70°','90°, 90°, 10°','60°, 60°, 70°','100°, 50°, 40°'],ANG(45,65),['Add each set.','Only one adds to exactly 180°.'],'45 + 65 + 70 = 180°. The others add to 190°.',v=>'Add the three angles. Do they make 180°?')];
+
+function arcItem(){let A=R(3,12)*5,B=R(3,12)*5;while(A+B>=170)B-=10;return{q:`Angles ${A}° and ${B}°. Third angle?`,ans:180-A-B,tol:1e-6,setup:()=>show(ANG(A,B)),fix:()=>'180 − the two angles.',quick:(180-A-B)+'°'}}
+
+/* ---------- forge ---------- */
+let FG={x:1,spec:null,done:false};
+function forgeInit(){$('#fctl').addEventListener('click',e=>{const t=e.target.closest('[data-f]');if(!t)return;FG.x=cl(FG.x+ +t.dataset.d,1,20);fDraw()});fNew()}
+function forgeOpen(){fDraw()}
+function fNew(){const p=R(3,8),q=R(p+1,11),kind=pick(['long','short','mid']);FG.spec={p,q,kind};FG.x=1;FG.done=false;
+  $('#fspec').innerHTML=`Two sides are <b>${p}</b> and <b>${q}</b>. Choose a whole-number third side that makes a triangle where the third side is the <b>${kind==='long'?'longest':kind==='short'?'shortest':'middle-length'}</b> side.`;$('#ffb').className='fb';fDraw()}
+function fDraw(){const{p,q}=FG.spec;$('#fb').innerHTML=triSide(FG.x,p,q,{ang:true});$('#fctl').innerHTML=`<div class="step"><label>third side</label><button data-f="x" data-d="-1">−</button><span>${FG.x}</span><button data-f="x" data-d="1">+</button></div>`}
+$('#fnew').onclick=fNew;
+$('#fsub').onclick=()=>{const{p,q,kind}=FG.spec,x=FG.x,f=$('#ffb'),no=t=>{bad();f.className='fb show no';f.innerHTML='<b>Not yet.</b> '+t};if(x<=q-p||x>=p+q)return no(`The sides do not close. The third side must be between ${q-p} and ${p+q}.`);
+  if(kind==='long'&&x<=q)return no('It closes, but it is not the longest side.');if(kind==='short'&&x>=p)return no('It closes, but it is not the shortest side.');if(kind==='mid'&&(x<=p||x>=q))return no(`It closes, but it is not between ${p} and ${q}.`);
+  good();forged(!FG.done);FG.done=true;f.className='fb show ok';f.innerHTML=`<b>Triangle built! +40 XP</b> ${p}, ${q}, ${x} works.`};
+
+/* ---------- lab ---------- */
+let LB={a:5,b:6,c:8};
+function ldraw(){const{a,b,c}=LB;$('#lb').innerHTML=triSide(a,b,c,{ang:true,done:false});
+  $('#lctl').innerHTML=[['a','BC'],['b','CA'],['c','AB']].map(([k,l])=>`<div class="step"><label>${l}</label><button data-l="${k}" data-d="-1">−</button><span>${LB[k]}</span><button data-l="${k}" data-d="1">+</button></div>`).join('');
+  const ok=a+b>c&&a+c>b&&b+c>a;$('#ltab').innerHTML=`<tbody><tr><td>BC + CA</td><td>${a+b} ${a+b>c?'>':'≤'} AB = ${c}</td></tr><tr><td>CA + AB</td><td>${b+c} ${b+c>a?'>':'≤'} BC = ${a}</td></tr><tr><td>AB + BC</td><td>${a+c} ${a+c>b?'>':'≤'} CA = ${b}</td></tr><tr><td>triangle?</td><td><b>${ok?'yes':'no'}</b></td></tr></tbody>`}
+function labOpen(){ldraw()}
+$('#vLab').addEventListener('click',e=>{const t=e.target.closest('[data-l]');if(!t)return;LB[t.dataset.l]=cl(LB[t.dataset.l]+ +t.dataset.d,1,15);ldraw()});
+
+
+/* ---------- save ---------- */
+let S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{},labbed:0};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const unlockAll=location.hash==='#unlock';
+const tot=()=>Object.values(S.stars).reduce((a,b)=>a+b,0);
+const rankOf=t=>RANKS.filter(r=>t>=r[0]).pop()[1];
+function stats(){const t=tot();$('#rank').textContent=rankOf(t);$('#stars').textContent=t+' / 36';$('#xp').textContent=S.xp;$('#fcount').textContent=S.forged;
+  const i=RANKS.findIndex(r=>r[1]===rankOf(t)),nx=RANKS[i+1],lo=RANKS[i][0];$('#xpfill').style.width=(nx?(t-lo)/(nx[0]-lo)*100:100)+'%';
+  $('#xpnext').textContent=nx?`${nx[0]-t} more star${nx[0]-t>1?'s':''} to ${nx[1]}`:'Top rank reached!';drawShelf()}
+/* ---------- badges ---------- */
+const BADGES=[['first','🎯','First Clear','Clear any level'],['flaw','💎','Flawless','3 stars on a level'],['nopeek','🙈','No Peeking','Clear 5 levels with no hints'],['sector','🏆','Sector Champ','3 stars on every level in a sector'],
+  ['boss','👑','Boss Beater','Clear a boss level'],['camp','🗺️','Campaign Complete','Clear all 12 levels'],['streak','🔥','On Fire','Arcade streak of 5'],['arc','⚡','Arcade 1,000','Score 1,000 in one run'],
+  ['forge','🔨','Forge Master','Build 3 orders in Forge'],['lab','🔬','Explorer','Visit the Lab'],['legend','🌟','Legend','Earn all 36 stars']];
+function drawShelf(){const n=BADGES.filter(b=>S.badges[b[0]]).length;$('#bcount').textContent=`${n} of ${BADGES.length}`;
+  $('#shelf').innerHTML=BADGES.map(([k,i,t,d])=>`<div class="bdg ${S.badges[k]?'on':'off'}" title="${d}"><i aria-hidden="true">${i}</i><div><b>${t}</b><span>${d}</span></div></div>`).join('')}
+function award(k){if(S.badges[k])return;const b=BADGES.find(x=>x[0]===k);S.badges[k]=1;S.xp+=25;save();
+  const t=document.createElement('div');t.className='toast';t.innerHTML=`<i aria-hidden="true">${b[1]}</i><div><b>Badge: ${b[2]}</b><small>${b[3]} · +25 XP</small></div>`;$('#toasts').appendChild(t);
+  tone(523,.12);tone(659,.12,.1);tone(784,.12,.2);tone(1047,.3,.3);setTimeout(()=>t.remove(),4200);stats()}
+function forged(first){if(first){S.forged++;S.xp+=40;save();stats();if(S.forged>=3)award('forge')}confetti(60)}
+/* ---------- effects ---------- */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function confetti(n=140){if(calm)return;const c=document.createElement('canvas');c.className='cf';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);const x=c.getContext('2d');
+  const cols=['#f5b400','#e8336a','#2f6fd6','#0b8a5a','#7a3e9d','#ff8a4c'],P=Array.from({length:n},()=>({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6+4,c:pick(cols),a:Math.random()*6}));let f=0;
+  (function step(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.45;p.x+=p.vx;p.y+=p.vy;p.a+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++f<110)requestAnimationFrame(step);else c.remove()})()}
+function shake(el){if(calm||!el)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')}
+function popAt(el,txt){if(calm||!el)return;const r=el.getBoundingClientRect(),d=document.createElement('div');d.className='pop';d.textContent=txt;d.style.left=(r.left+r.width/2-30)+'px';d.style.top=(r.top-10)+'px';document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}
+
+/* ---------- sound ---------- */
+let snd=true,AC;
+function tone(f,d,dl=0){if(!snd)return;try{AC=AC||new AudioContext();const t=AC.currentTime+dl,o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.13,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}}
+const good=()=>{tone(660,.12);tone(990,.2,.1)},bad=()=>tone(170,.28);
+$('#snd').onclick=()=>{snd=!snd;$('#snd').setAttribute('aria-pressed',snd);$('#snd').textContent='Sound '+(snd?'on':'off')};
+
+/* ---------- play ---------- */
+let PS=null;const pfb=$('#pfb');
+function startPlay(it,extra){PS=Object.assign({miss:0,hints:0,hi:0,done:false,pick:null},extra||{},{it});
+  const inp=it.inp||'num';$('#ptip').innerHTML=`<div class="q">${it.q}</div>`+(it.note?`<div style="margin-top:6px;color:var(--mut);font-size:15px">${it.note}</div>`:'');
+  $('#pans').hidden=inp!=='num';$('#av').value='';$('#avn').value='';$('#avd').value='';$('#aunit').textContent=it.unit||'';fracMode(false);$('#afb').hidden=!it.frac;$('#av').placeholder=it.frac?'2/3 or 0.5':'';
+  const cards=$('#pcards');cards.hidden=inp!=='choice';
+  if(inp==='choice'){PS.order=it.keep?it.opts.map((_,i)=>i):shuffle(it.opts.map((_,i)=>i));cards.innerHTML=PS.order.map(i=>`<button data-i="${i}" aria-pressed="false">${it.opts[i]}</button>`).join('')}
+  $('#hint').hidden=!!PS.arc;pfb.className='fb';
+  if(it.setup)it.setup();
+  if(inp==='num'&&PS.arc)setTimeout(()=>$('#av').focus(),30)}
+$('#pcards').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b||PS.done)return;PS.pick=+b.dataset.i;$$('#pcards button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(PS.arc)$('#lock').click()});
+function judge(it,v){if(it.check)return it.check(v);
+  if((it.inp||'num')==='choice')return v===it.ok?null:(it.fix?it.fix(v):'Not that one. Look again.');
+  return near(v,it.ans,it.tol||1e-6)?null:(it.fix?it.fix(v):'Not yet. Check your work.')}
+$('#lock').onclick=()=>{const P=PS;if(!P||P.done)return;const it=P.it,inp=it.inp||'num';let v,msg=null;
+  if(inp==='num'){if(!$('#afr').hidden){const n=num($('#avn').value),d=num($('#avd').value);v=n/d;if(isNaN(n)||isNaN(d)||d===0)msg='Type a number.'}else{v=num($('#av').value);if(isNaN(v))msg='Type a number.'}}
+  else if(inp==='choice'){v=P.pick;if(v==null)msg='Choose an answer first.'}
+  if(!msg)msg=judge(it,v);
+  if(msg){if(msg!=='Type a number.'&&msg!=='Choose an answer first.'){P.miss++;bad();shake($('#vPlay .duo'));if(P.arc)arcMiss()}pfb.className='fb show no';pfb.innerHTML='<b>Not yet.</b> '+msg;return}
+  P.done=true;good();if(it.onSolve)it.onSolve();P.arc?arcWin():campWin()};
+['#av','#avn','#avd'].forEach(s=>$(s).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#lock').click()}}));
+function fracMode(on){$('#afr').hidden=!on;$('#av').hidden=on;$('#afb').textContent=on?'Type a decimal':'Type a fraction';if(on)setTimeout(()=>$('#avn').focus(),20)}
+$('#afb').onclick=()=>fracMode($('#afr').hidden);
+$('#hint').onclick=()=>{const it=PS.it,h=it.hints||['Read the problem again and use the board.'];const i=Math.min(PS.hi,h.length-1);PS.hi++;PS.hints++;if(it.onHint)it.onHint(i);pfb.className='fb show hint';pfb.innerHTML=`<b>Hint ${i+1}:</b> ${h[i]}`};
+
+/* ---------- campaign ---------- */
+function drawMap(){$('#map').innerHTML=SECT.map(([t,d],si)=>{const ss=[0,1,2].reduce((a,j)=>a+(S.stars[si*3+j]||0),0);return`<div class="sec"><h2>${t}<span class="prog">★ ${ss}/9 ${S.chests[si]?'· 🎁 bonus claimed':'· 🎁 clear all 3 for +100 XP'}</span></h2><p>${d}</p><div class="lvls">${LV.slice(si*3,si*3+3).map((L0,j)=>{const i=si*3+j,st=S.stars[i]||0,open=unlockAll||i===0||(S.stars[i-1]||0)>0;
+  return`<button class="lv${j===2?' boss':''}" data-i="${i}" ${open?'':'disabled'}><span class="n">Level ${i+1}${j===2?' · <span class="bt">👑 Boss</span>':''}${open?'':' · 🔒'}</span><span class="t">${L0.n}</span><span class="s">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></span></button>`}).join('')}</div></div>`}).join('')}
+$('#map').addEventListener('click',e=>{const b=e.target.closest('.lv');if(b&&!b.disabled)openLevel(+b.dataset.i)});
+function openLevel(i){const L0=LV[i];view('vPlay');$('#back').textContent='← Map';$('#arcbar').classList.remove('on');$('#ptag').textContent=`Level ${i+1} · ${SECT[Math.floor(i/3)][0]}`;$('#pname').textContent=L0.n;startPlay(L0,{lvl:i})}
+function campWin(){const i=PS.lvl,boss=i%3===2,st=1+(PS.miss===0)+(PS.hints===0),old=S.stars[i]||0,r0=rankOf(tot());let gain=Math.max(0,st-old)*50*(boss?2:1);S.stars[i]=Math.max(old,st);
+  const si=Math.floor(i/3);let chest='';if(!S.chests[si]&&[0,1,2].every(j=>S.stars[si*3+j])){S.chests[si]=1;gain+=100;chest=`<div class="rankup">🎁 Sector cleared! +100 XP bonus</div>`}
+  S.xp+=gain;if(!PS.hints)S.nohint++;save();const r1=rankOf(tot());stats();drawMap();
+  award('first');if(st===3)award('flaw');if(S.nohint>=5)award('nopeek');if(boss)award('boss');if([0,1,2,3].some(k=>[0,1,2].every(j=>S.stars[k*3+j]===3)))award('sector');if(LV.every((_,k)=>S.stars[k]))award('camp');if(tot()>=36)award('legend');
+  const up=r1!==r0?`<div class="rankup">⬆️ Rank up! You are now a <b>${r1}</b>.</div>`:'';confetti(up||chest?220:st===3?140:70);
+  overlay(`<h2>${boss?'👑 Boss beaten!':WIN}</h2><div class="big">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></div><p>${PS.miss?'Solved with '+PS.miss+' miss'+(PS.miss>1?'es':''):'First try'}${PS.hints?' · '+PS.hints+' hint'+(PS.hints>1?'s':''):''}${gain?' · +'+gain+' XP'+(boss&&gain?' (boss ×2)':''):''}</p>${up}${chest}${PS.it.why?`<div class="sum">${PS.it.why}</div>`:''}
+  <div class="acts"><button class="btn" data-o="again">Replay</button><button class="btn" data-o="map">Map</button>${i<11?'<button class="btn go" data-o="next">Next level</button>':''}</div>`)}
+
+/* ---------- arcade ---------- */
+let AS=null;
+function arcIntro(){overlay(`<h2>Arcade</h2><p>90 seconds. ${ARC_RULES}<br>Each one is worth 100 points plus 50 for every answer in your streak. A wrong answer costs 5 seconds.</p><p>Best score: <b>${S.best}</b></p><div class="acts"><button class="btn" data-o="map">Not now</button><button class="btn go" data-o="arcgo">Start</button></div>`)}
+function arcStart(){if(calm){arcGo();return}let n=3;ov.hidden=false;$('#ovc').style.background='transparent';$('#ovc').style.boxShadow='none';const tick=()=>{$('#ovc').innerHTML=`<div class="cd">${n||'Go!'}</div>`;tone(n?440:880,.15);if(n--<1)setTimeout(()=>{ov.hidden=true;$('#ovc').style.background='';$('#ovc').style.boxShadow='';arcGo()},500);else setTimeout(tick,700)};tick()}
+function arcGo(){clearInterval(AS&&AS.iv);AS={score:0,streak:0,n:0,end:Date.now()+90000};view('vPlay');$('#back').textContent='End run';$('#arcbar').classList.add('on');$('#ptag').textContent='Arcade';arcNext();
+  AS.iv=setInterval(()=>{const t=Math.max(0,Math.ceil((AS.end-Date.now())/1000));$('#atime').textContent=t;$('#atime').parentElement.classList.toggle('hurry',t<=10);if(t<=0)arcEnd()},200);arcHud()}
+function arcNext(){AS.n++;$('#pname').textContent=ARC_NAME+' '+AS.n;startPlay(arcItem(),{arc:true})}
+function arcHud(){$('#ascore').textContent=AS.score;$('#astreak').textContent=(AS.streak>=3?'🔥 ':'')+'×'+(AS.streak+1);$('#astreak').parentElement.classList.toggle('hot',AS.streak>=3)}
+function arcWin(){const pts=100+50*AS.streak;AS.score+=pts;AS.streak++;arcHud();popAt($('#ascore'),'+'+pts);if(AS.streak>=5)award('streak');if(AS.score>=1000)award('arc');if(AS.streak===5||AS.streak===10)confetti(50);pfb.className='fb show ok';pfb.innerHTML='<b>Correct!</b> '+(PS.it.quick||'')+' Next…';setTimeout(()=>{if(AS&&Date.now()<AS.end)arcNext()},900)}
+function arcMiss(){AS.streak=0;AS.end-=5000;arcHud()}
+function arcEnd(){if(!AS)return;clearInterval(AS.iv);const sc=AS.score,nb=sc>S.best,gain=Math.floor(sc/20);if(nb)S.best=sc;S.xp+=gain;save();stats();AS=null;
+  if(nb&&sc)confetti(160);overlay(`<h2>${nb&&sc?'🏅 New record!':'Time!'}</h2><div class="big" style="letter-spacing:0">${sc}</div><p>${nb?'New best score!':'Best: '+S.best} · +${gain} XP</p><div class="acts"><button class="btn" data-o="map">Map</button><button class="btn go" data-o="arcgo">Play again</button></div>`)}
+
+/* ---------- navigation ---------- */
+const VIEWS=['vMap','vPlay','vForge','vLab'];
+function view(v){VIEWS.forEach(x=>$('#'+x).hidden=x!==v);window.scrollTo({top:0})}
+function tabSel(v){$$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v))}
+$$('.tab').forEach(t=>t.onclick=()=>{if(AS){clearInterval(AS.iv);AS=null}const v=t.dataset.v;tabSel(v);
+  if(v==='map'){drawMap();view('vMap')}else if(v==='forge'){view('vForge');forgeOpen()}else if(v==='lab'){view('vLab');labOpen();award('lab')}else{view('vMap');arcIntro()}});
+$('#back').onclick=()=>{if(AS){arcEnd();return}tabSel('map');drawMap();view('vMap')};
+const ov=$('#ov');function overlay(h){$('#ovc').innerHTML=h;ov.hidden=false;const b=ov.querySelector('.btn.go')||ov.querySelector('.btn');if(b)b.focus()}
+ov.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;ov.hidden=true;const o=b.dataset.o;
+  if(o==='next')openLevel(PS.lvl+1);else if(o==='again')openLevel(PS.lvl);else if(o==='arcgo'){tabSel('arc');arcStart()}else{tabSel('map');drawMap();view('vMap')}});
+$('#rs').onclick=()=>{S={stars:{},xp:0,best:0,forged:0,badges:{},nohint:0,chests:{},labbed:0};save();stats();drawMap()};
+stats();drawMap();forgeInit();
+
+}
+</script>
+</body>
+</html>

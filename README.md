@@ -79,6 +79,9 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **6.2E - Fair Share: Fractions as Division** | 6.2E | [Play](https://srajulietorres.github.io/Sandboxes/6-2e-fair-share.html) |
 | **6.4A - Rule Race: Additive and Multiplicative Relationships** | 6.4A | [Play](https://srajulietorres.github.io/Sandboxes/6-4a-rule-race.html) |
 | **6.4C - Ratio Lens: Ratios as Multiplicative Comparisons** | 6.4C | [Play](https://srajulietorres.github.io/Sandboxes/6-4c-ratio-lens.html) |
+| **6.7B - Equation or Expression: Telling Them Apart** | 6.7B | [Play](https://srajulietorres.github.io/Sandboxes/6-7b-equation-or-expression.html) |
+| **6.8A - Triangle Rules: Angles and Side Lengths** | 6.8A | [Play](https://srajulietorres.github.io/Sandboxes/6-8a-triangle-rules.html) |
+| **6.9B - Number Line Stories: Graphing and Matching One-Step Equations and Inequalities** | 6.9B | [Play](https://srajulietorres.github.io/Sandboxes/6-9b-number-line-stories.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
