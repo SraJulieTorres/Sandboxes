@@ -122,6 +122,7 @@ The home page is a dashboard: students choose their course (Grade 6 Advanced, Gr
 | **A.11A - Root Simplify: Simplifying Square Root Expressions** | A.11A | [Play](https://srajulietorres.github.io/Sandboxes/a-11a-root-simplify.html) |
 | **A.12B - Function Machine: Evaluating Function Notation** | A.12B | [Play](https://srajulietorres.github.io/Sandboxes/a-12b-function-machine.html) |
 | **A.12C - Sequence Lab: Recursive and Explicit Sequences** | A.12C | [Play](https://srajulietorres.github.io/Sandboxes/a-12c-sequence-lab.html) |
+| **A.12E - Solve For It: Literal Equations and Formulas** | A.12E | [Play](https://srajulietorres.github.io/Sandboxes/a-12e-solve-for-it.html) |
 | **8.2D - Real Order: Ordering Real Numbers** | 8.2D | [Play](https://srajulietorres.github.io/Sandboxes/8-2d-real-order.html) |
 
 ## A.2A - Box It: Domain and Range
